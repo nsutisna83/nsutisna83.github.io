@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nana Sutisna</title>
+<meta name="description" content="Nana Sutisna, lecturer and researcher in chip design at Institut Teknologi Bandung: research, projects, publications and teaching.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Saira+Semi+Condensed:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1020);--ink:light-dark(#11142a,#eceefa);--soft:light-dark(#50556f,#a9afcb);--line:light-dark(#d5d8e6,#2c3252);--link:light-dark(#1838c4,#9db0ff);--red:light-dark(#d01c36,#ff7486);--blue:#1b3bd0;--yellow:#ffd644}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,nav,.yr,.code{font-family:"Saira Semi Condensed","Arial Narrow",sans-serif}
+h1,h2,h3,p,ul,dl,dd{margin:0}ul{padding:0;list-style:none}
+h1{font-size:clamp(42px,6vw,60px);line-height:1;font-weight:700}
+h2{font-size:clamp(32px,4vw,42px);line-height:1.05;font-weight:700;margin-bottom:28px;text-wrap:balance}
+h3{font-size:19px;line-height:1.3;font-weight:600}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.soft{color:var(--soft);font-size:15px}
+.blue{background:var(--blue);color:#fff}.blue a{color:#fff}.blue :focus-visible,.blue:focus-visible{outline-color:var(--yellow)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:18px;font-weight:500;margin-bottom:clamp(20px,4vw,48px)}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+#top{padding-top:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p{max-width:34em;margin-top:20px}.hero .role{font-size:20px;line-height:1.4;font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acts a{display:flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid #fff;text-decoration:none;font-weight:600}
+.acts a:first-child{background:var(--yellow);border-color:var(--yellow);color:#11142a}.acts a:hover{text-decoration:underline}
+#die{width:100%;display:block}#die text{font:600 26px "Saira Semi Condensed","Arial Narrow",sans-serif}
+#die a:hover>rect:first-child,#die a:focus-visible>rect:first-child{stroke:#fff;stroke-width:6}
+.about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about p+p{margin-top:16px}.about p{max-width:66ch}
+.rows li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}
+.yr{font-size:18px;font-weight:600;line-height:1.35}
+.yg{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 28px;border-top:2px solid var(--ink);padding:18px 0 26px}
+.yg>.yr{font-size:34px;font-weight:700;line-height:1}
+.yg li{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:2px 24px}.yg li+li{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.yg i{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+.pi{color:var(--red);font-weight:600}
+.gantt li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 36px;padding:16px 0;border-top:1px solid #ffffff50;align-items:center}
+.gantt p{font-size:15px}.track{position:relative;height:26px;background:repeating-linear-gradient(90deg,#ffffff45 0 1px,#0000 1px 20%)}
+.track b{position:absolute;inset-block:3px;min-width:6px;background:var(--yellow)}
+.axis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;font-size:14px}.axis div{display:grid;grid-template-columns:repeat(5,1fr)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.fil button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:0 14px;background:none;color:var(--ink);border:2px solid var(--line);cursor:pointer}
+.fil button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+#pubs li p{max-width:80ch}#pubs strong{font-weight:600}
+.yel{background:var(--yellow);color:#11142a}
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.lv h3{font-size:22px;font-weight:700;border-bottom:3px solid #11142a;padding-bottom:8px}
+.lv li{padding:12px 0;border-bottom:1px solid #11142a45;line-height:1.35}.code{display:block;font-weight:600;font-size:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,5vw,72px)}
+.two .rows li{grid-template-columns:104px minmax(0,1fr);gap:4px 20px}
+footer .mail{font:700 clamp(28px,5vw,48px)/1.15 "Saira Semi Condensed",sans-serif;overflow-wrap:anywhere}
+footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{display:flex;align-items:center;min-height:44px}
+@media(max-width:860px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}.about,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.yg,.yg li,.rows li,.two .rows li,.gantt li,.axis{grid-template-columns:minmax(0,1fr)}.yg>.yr{margin-bottom:14px}.axis>span{display:none}nav{gap:0 18px}}
+@media(max-width:420px){.lv{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="band blue" id="top"><div class="in">
+<nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#chips">Chip design</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Nana Sutisna</h1>
+<p class="role">Lecturer and researcher in chip design, School of Electrical Engineering and Informatics, Institut Teknologi Bandung</p>
+<p>Energy-efficient processors built for specific jobs: AI accelerators, RISC-V systems on chip and wireless baseband.</p>
+<div class="acts"><a href="#publications">Publications</a><a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a></div></div>
+<svg id="die" viewBox="-20 -20 640 640" role="group" aria-label="Illustrated chip floorplan. Each block is a research area and links to related work."></svg></div>
+</div></header>
+<main>
+<section class="band" id="about"><div class="in about"><div><h2>Computing hardware shaped around the application</h2>
+<p>Dr. Nana Sutisna has more than 20 years of experience in IC design, digital systems, computer architecture and hardware accelerator development. His research covers AI/ML hardware, edge AI, FPGA and SoC, VLSI, IoT systems and semiconductor technology.</p>
+<p>His work focuses on energy-efficient, application-specific computing architectures: AI accelerators, RISC-V-based SoCs, FPGA-based edge computing and hardware–software co-design. Applications include autonomous systems, intelligent sensing, wireless communication and smart grids. He has taken part in national and international research collaborations in semiconductor design, smart grid and advanced computing systems.</p></div>
+<div><h3>Research interests</h3><ul class="rows" style="margin-top:12px" id="ints"></ul></div></div></section>
+<section class="band" id="projects" style="padding-top:0"><div class="in"><h2>Research projects</h2><div id="proj"></div></div></section>
+<section class="band blue" id="chips"><div class="in"><h2>Chip design in industry</h2><div class="axis"><span></span><div aria-hidden="true"><span>2006</span><span>2009</span><span>2012</span><span>2015</span><span>2018</span></div></div><ul class="gantt" id="gantt"></ul></div></section>
+<section class="band" id="publications"><div class="in"><h2>Selected publications</h2><div class="fil" id="fil" role="group" aria-label="Filter by topic"></div><ul class="rows" id="pubs" aria-live="polite"></ul>
+<p class="soft" style="margin-top:20px">* Corresponding author. The full list is on <a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a>.</p></div></section>
+<section class="band yel" id="teaching"><div class="in"><h2>Courses taught at ITB</h2><div class="lv" id="crs"></div></div></section>
+<section class="band" id="career"><div class="in two"><div><h2>Positions</h2><ul class="rows" id="pos"></ul></div><div><h2>Education</h2><ul class="rows" id="edu"></ul></div><div><h2>Consultancy</h2><ul class="rows" id="con"></ul></div><div><h2>Honors and awards</h2><ul class="rows" id="awd"></ul></div></div></section>
+</main>
+<footer class="band blue" id="contact"><div class="in"><h2>Contact</h2><a class="mail" href="mailto:nsutisna@itb.ac.id">nsutisna@itb.ac.id</a>
+<p style="margin-top:16px">School of Electrical Engineering and Informatics, Institut Teknologi Bandung, Indonesia</p>
+<ul><li><a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a></li><li><a href="https://orcid.org/0000-0002-8435-9242">ORCID</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=56038758900">Scopus</a></li><li><a href="#top">Back to top</a></li></ul></div></footer>
+<script>{
+const $=i=>document.getElementById(i),put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
+const row=([y,t,s])=>`<li><span class="yr">${y}</span><div><h3>${t}</h3>${s?`<p class="soft">${s}</p>`:''}</div></li>`;
+
+put('ints',['VLSI design','Energy-efficient edge AI accelerators','Multi-core RISC-V systems on chip','Edge computing and intelligent systems','Wireless communication system design'],t=>`<li style="display:block;padding:11px 0">${t}</li>`);
+
+// Projects: [English title, programme, role, original Indonesian title if any]
+const PI='Principal investigator';
+const projects={
+2026:[['Wearable system on chip for health monitoring','LPDP RISPRO Commercial Research Grant',PI],
+['Energy-efficient edge AI system on chip based on multi-core RISC-V with integrated AI accelerator','ITB Flagship Research',PI],
+['Hardware and software development of Java Card to support digital transformation','PRIMESTeP innovation development',PI,'Pengembangan Hardware-Software Javacard Untuk Mendukung Transformasi Digital'],
+['AI-based visual perception with FPGA acceleration for object detection and tracking on UAVs','ITB Young Lecturer Capacity Development Research','Research member','Pengembangan Sistem Persepsi Visual Berbasis Kecerdasan Buatan dengan Akselerasi FPGA untuk Deteksi dan Penjejakan Objek pada UAV'],
+['Hardware accelerator for DNA sequence analysis based on AI and parallel computing','P2MI Research, STEI ITB','','Perancangan Hardware Accelerator untuk Analisis Sekuens DNA Berbasis Artificial Intelligent dan Komputasi Paralel']],
+2025:[['Multi-core RISC-V processor for efficient and scalable computing','ITB Flagship Research',PI],
+['Torus-based fully homomorphic encryption hardware accelerator for secured deep learning','National Competitive Research (PFR)','Member'],
+['AI-based substation diagnostic and monitoring system through health indices and state of operational condition','National Competitive Research (PT-LP)','Member'],
+['Brain–machine interface hardware decoder based on spiking neural networks, implemented on FPGA','P2MI Research, STEI ITB','','Perancangan Hardware Decoder Brain-Machine Interface (BMI) Berbasis Spiking Neural Network (SNN) dan Implementasinya pada FPGA']],
+2024:[['Intelligent and energy-efficient memory system in data-intensive applications for green computing platforms','ITB Flagship Research',PI],
+['Data-driven machine learning intersection control for urban traffic: a case study in Bandung, Indonesia','Young Lecturer Capacity Development Research','Research member','Desain Kendali Persimpangan Pembelajaran Mesin Berbasis Data untuk Lalu Lintas Perkotaan: Studi Kasus di Bandung, Indonesia']],
+2023:[['Hardware accelerator design of deep reinforcement learning for continuous control in mobile robots','P2MI Research, STEI ITB',PI],
+['Hardware-accelerated smart navigation control for vehicle platoons based on deep reinforcement learning','P2MI Research, STEI ITB',PI]],
+2022:[['Deep learning-based physical layer for machine-to-machine communications in the 5G era','ITB Young Lecturer Capacity Development Research','Co-investigator'],
+['Visible light communication modem for car-to-car communications','Indonesia Collaborative Research','Co-investigator','Perancangan Modem Visible Light Communications untuk aplikasi Car-to-Car Communications'],
+['FPGA-based communication device prototype for tactical communications','PT. Hariff DTE, 2022–2023','Researcher','Pengembangan Prototipe Perangkat Komunikasi berbasis FPGA untuk Tactical Communications'],
+['Low-complexity accelerator for AI processors','','Team member','Rancangan Low Complexity Accelerator Prosesor Artificial Intelligence']],
+2021:[['Flexible and configurable deep reinforcement learning processor for smart navigation in factory systems','',PI],
+['Programmable architecture for AI processors','','Team member','Rancangan Programmable Arsitektur Prosesor Artificial Intelligence']]};
+put('proj',Object.keys(projects).sort((a,b)=>b-a),y=>`<div class="yg"><div class="yr">${y}</div><ul>${projects[y].map(([t,g,r,o])=>`<li><div><h3>${t}</h3>${g?`<p class="soft">${g}</p>`:''}${o?`<i lang="id">${o}</i>`:''}</div><span class="${r===PI?'pi':'soft'}">${r}</span></li>`).join('')}</ul></div>`);
+
+// Industry: [title, role and company, detail, dates, start, end] on a 2006–2021 axis
+put('gantt',[
+['WLAN chip design','Lead engineer, Radrix Co. Ltd. and Kyutech, Japan','High-throughput WLAN based on 802.11n and 802.11ac; low-latency wireless for factory automation.','2017–2020',2017,2021],
+['WiMAX chipset, OFDMA PHY','Lead engineer, Xirka Silicon Technologies','System architecture, main control, PHY transceiver and its verification system.','Jan 2010 – Apr 2013',2010,2013.33],
+['WiMAX chipset, OFDM system','Lead engineer, Versatile Silicon Technologies','Front-end modules, PHY transceiver control and system integration.','Apr 2008 – Dec 2009',2008.25,2010],
+['Barcode chipset','Engineer, Versatile Silicon Technologies, with OPTO Electronics and Logic Research Co., Japan','ASIC design of DSP modules and SoC design.','Sep 2007 – Feb 2008',2007.67,2008.17],
+['Shaver chipset','Engineer, Versatile Silicon Technologies, with Kyoei, Japan','Digital processing for the power controller.','Jun – Sep 2007',2007.42,2007.75],
+['iBurst wireless system chipset','Engineer, Versatile Silicon Technologies, with Kyocera and Logic Research Co., Japan','Baseband chipset for wireless broadband on the HC-SDMA standard.','Sep 2006 – Apr 2007',2006.67,2007.33],
+['SPITZER-MPEG chip verification','Engineer, Versatile Silicon Technologies, with Fujitsu and Logic Research Co., Japan','Test suite for functional testing of the MPEG chip.','Jun – Sep 2006',2006.42,2006.75]
+],([t,r,d,w,a,b])=>`<li><div><h3>${t}</h3><p>${r}</p><p>${d}</p></div><div><p>${w}</p><div class="track"><b style="left:${(a-2006)/.15}%;width:${(b-a)/.15}%"></b></div></div></li>`);
+
+// Publications: [year, topic, title, authors, venue, DOI]
+const A='IEEE Access',pubs=[
+[2026,'ai','A Comprehensive Review on Hardware Accelerator for YOLO Model using Sparse Data','Devi Noor Endrawati, Infall Syafalni, Nana Sutisna, Trio Adiono',A+', vol. 14, pp. 123552–123579','10.1109/ACCESS.2026.3715073'],
+[2025,'wl','Parallel and Pipeline Multicore OFDM Baseband Processor for Wideband UOWC Systems','Trio Adiono, Erwin Setiawan, Michael Jonathan, Nana Sutisna*, Rahmat Mulyawan, Infall Syafalni, Wasiu O. Popoola','IEEE Transactions on Circuits and Systems I: Regular Papers, vol. 72, no. 12','10.1109/TCSI.2025.3575072'],
+[2025,'wl','Design and implementation of a real-time SDR-FPGA-based versatile radio frequency OFDM system','Trio Adiono, Michael Jonathan, Erwin Setiawan, Nana Sutisna*, Rahmat Mulyawan, Infall Syafalni','Integration','10.1016/j.vlsi.2025.102486'],
+[2025,'ai','Key Considerations for Real-Time Object Recognition on Edge Computing Devices','Nico Surantha, Nana Sutisna','Applied Sciences, 15(13), 7533','10.3390/app15137533'],
+[2025,'rl','Hardware-Software Stitching Algorithm in Lightweight Q-Learning System on Chip (SoC) for Shortest Path Optimization','Yahwista Salomo, Infall Syafalni, Nana Sutisna*, Trio Adiono',A,'10.1109/ACCESS.2025.3578681'],
+[2025,'ai','Parallel R(2+1)D CNN Acceleration Cores Using Winograd for Fish Appetite Detection',"Agape D'sky, Infall Syafalni, Nana Sutisna, Rahmat Mulyawan, Nur Ahmadi, Trio Adiono",'IEEE Transactions on AgriFood Electronics, pp. 1–14','10.1109/TAFE.2025.3564613'],
+[2025,'rl','Low Complexity and Scalable Architecture of Dual-Mode Training and Inference Hardware Accelerator for Deep Q-Network (DQN) Based Edge Computing','A. Sumarudin, Nana Sutisna, Infall Syafalni, Bambang Riyanto Trilaksono, Trio Adiono',A+', vol. 13, pp. 71705–71722','10.1109/ACCESS.2025.3562835'],
+[2024,'ai','A Comprehensive Design of Hybrid R(2+1)D-CNN and Dense Network with Multi-Modal Sensor for Fish Appetite Detection',"Infall Syafalni, Agape D'sky, Nana Sutisna, Trio Adiono",A+', vol. 12, pp. 159719–159737','10.1109/ACCESS.2024.3478831'],
+[2024,'he','Morphological Arrhythmia Classification Based on Inter-patient and Two Leads ECG using Machine Learning','Hasballah Zakaria, Elsa Sari Hayunah Nurdiniyah, Astri Maria Kurniawati, Dziban Naufal, Nana Sutisna',A+', vol. 12','10.1109/ACCESS.2024.3469640'],
+[2024,'wl','A Scalable Design of A Full-Stack Real-Time OFDM Baseband Processor for Network-Enabled VLC Systems','Trio Adiono, Erwin Setiawan, Michael Jonathan, Rahmat Mulyawan, Nana Sutisna, Infall Syafalni, Wasiu O. Popoola',A+', vol. 12, pp. 94527–94542','10.1109/ACCESS.2024.3425720'],
+[2024,'ai','Efficient Real-Time Smart Keyword Spotting Using Spectrogram-Based Hybrid CNN-LSTM for Edge System','Infall Syafalni, Clarence Amadeus, Nana Sutisna, Trio Adiono',A+', vol. 12, pp. 43109–43125','10.1109/ACCESS.2024.3380350'],
+[2023,'ai','Fast and Scalable Multicore YOLOv3-Tiny Accelerator Using Input Stationary Systolic Architecture','Trio Adiono, Rhesa Muhammad Ramadhan, Nana Sutisna, Infall Syafalni, Rahmat Mulyawan, Chang-Hong Lin','IEEE Transactions on Very Large Scale Integration (VLSI) Systems, vol. 31, no. 11, pp. 1774–1787','10.1109/TVLSI.2023.3305937'],
+[2023,'wl','High Throughput and Low Latency Wireless Communication System using Bandwidth-Efficient Transmission for Medical Internet of Thing','Astri Maria Kurniawati, Nana Sutisna, Hasballah Zakaria, Tati L. Mengko, Yuhei Nagao, Hiroshi Ochi','International Journal of Technology, vol. 14, no. 4','10.14716/ijtech.v14i4.5234'],
+[2023,'rl','FARANE-Q: Fast Parallel and Pipeline Q-Learning Accelerator for Configurable Reinforcement Learning SoC','Nana Sutisna, Andy M. R. Ilmy, I. Syafalni, R. Mulyawan, T. Adiono, et al.',A+', vol. 11, pp. 144–161','10.1109/ACCESS.2022.3232853'],
+[2022,'wl','A Real-Time Baseband Processor for Li-Fi Internet Access','Erwin Setiawan, Trio Adiono, Rahmat Mulyawan, Nana Sutisna, Infall Syafalni, Wasiu O. Popoola','Wireless Communications and Mobile Computing, vol. 2022','10.1155/2022/6154495'],
+[2022,'se','Efficient Homomorphic Encryption Accelerator with Integrated PRNG using Low-Cost FPGA','I. Syafalni, G. Jonatan, N. Sutisna, R. Mulyawan, T. Adiono',A+', vol. 10, pp. 7753–7771','10.1109/ACCESS.2022.3143804'],
+[2021,'ai','Low Latency YOLOv3-Tiny Accelerator for Low-Cost FPGA Using General Matrix Multiplication Principle','T. Adiono, A. Putra, N. Sutisna, I. Syafalni, R. Mulyawan',A+', vol. 9, pp. 141890–141913','10.1109/ACCESS.2021.3120629'],
+[2020,'wl','Retransmission Diversity with Channel Selectivity for High Reliable and Low Latency Industrial Wireless Control System','A. M. Kurniawati, N. Sutisna, L. Lanante Jr, Y. Nagao, M. Kurosaki, H. Ochi','Journal of Signal Processing, 24(3), pp. 81–90'],
+[2016,'wl','Unified HW/SW Co-Verification Methodology for High Throughput Wireless Communication System','N. Sutisna, R. Hongyo, L. Lanante, Y. Nagao, M. Kurosaki, H. Ochi','IPSJ Transactions on System LSI Design Methodology, vol. 9, pp. 61–71']];
+const topics={all:'All',ai:'Edge AI',rl:'Reinforcement learning',wl:'Wireless',se:'Encryption',he:'Health sensing'};
+const show=k=>{
+ put('fil',Object.keys(topics),t=>`<button id="f-${t}" data-t="${t}" aria-pressed="${t===k}">${topics[t]} (${t==='all'?pubs.length:pubs.filter(p=>p[1]===t).length})</button>`);
+ put('pubs',pubs.filter(p=>k==='all'||p[1]===k),([y,,t,a,v,d])=>`<li><span class="yr">${y}</span><div><h3>${d?`<a href="https://doi.org/${d}">${t}</a>`:t}</h3><p>${a.replace(/(Nana|N\.) Sutisna\*?/,'<strong>$&</strong>')}</p><p class="soft">${v}</p></div></li>`)};
+show('all');
+$('fil').addEventListener('click',e=>{const t=e.target.dataset.t;if(t){show(t);$('f-'+t).focus()}});
+
+put('crs',[['2000 level',[['EL2002','Digital System Design'],['EL2005','Electronics I'],['EB2202','Biomedical Electronics']]],['3000 level',[['EL3009','Electronics II']]],['4000 level',[['EL4011','Analog Mixed Signal IC Design'],['EL4013','VLSI System Design'],['EL4091','Capstone Project / Final Project'],['IF4051','IoT System Design']]],['5000 level',[['EL5002','Selected Topic on Electrical Engineering'],['EL5031','Advanced IC Design'],['EL5035','VLSI for Digital Signal Processing']]]],([l,c])=>`<div><h3>${l}</h3><ul>${c.map(([k,n])=>`<li><span class="code">${k}</span>${n}</li>`).join('')}</ul></div>`);
+
+put('pos',[['2020–now','Lecturer','School of Electrical Engineering and Informatics, ITB'],['2005–2013, 2020–now','Researcher','ITB Microelectronic Center'],['Oct–Dec 2023','Visiting researcher','Interuniversity Micro-Electronics Center (IMEC), Leuven, Belgium'],['2017–2020','Postdoctoral researcher','Kyushu Institute of Technology Incubation Center, Japan']],row);
+put('edu',[['2017','Doctoral degree, VLSI design','Kyushu Institute of Technology, Japan. Thesis: Unified HW/SW co-verification framework for Large Scale Circuits'],['2011','Master degree, microelectronics, cum laude','Institut Teknologi Bandung. Thesis: A Flexible VLSI Architecture for PHY WiMAX OFDMA System Based on Distributed Control Unit Design'],['2005','Bachelor degree, electrical engineering, cum laude','Institut Teknologi Bandung. Thesis: Design and Implementation 32-bit RISC Processor SIEGE32']],row);
+put('con',[['2026','Technical evaluation of ComFail alarms at the 500 kV Peranap and New Aur Duri substations','PLN Pusmanpro'],['2025','Data and voice telecommunication study for smart grid, distribution sub-stream','PLN Engineering'],['2024','Framework and implementation study for Advanced Metering Infrastructure (AMI)','PT. PLN'],['2022','Study of the Japanese semiconductor industry and potential cooperation with Indonesia','Subject matter expert, Indonesian Embassy in Tokyo'],['','Global semiconductor supply chain analysis and Indonesia’s strategic position','Ministry of Higher Education, Science, and Technology']],row);
+put('awd',[['2024','ITB Recognition Award for Research/Innovation Contribution'],['2021','Best Paper Award','International Symposium on Electronic and Smart Devices (ISESD)'],['2015','KDDI Scholarship for Graduate Student'],['2014','Live Demonstration Award','IEEE Asia Pacific Conference on Circuits and Systems (APCCAS)'],['2011','Technical Program Committee Best Paper Award','IEEJ International Analog VLSI Workshop']],row);
+
+// Chip illustration
+const R=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`,
+ N=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),
+ L=(d,s,w=3)=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}"/>`,
+ T=(x,y,t,f)=>`<text x="${x}" y="${y}" fill="${f}">${t}</text>`,
+ B=(k,l,s)=>`<a href="#${k==='pr'?'projects':'publications'}" data-t="${k}" aria-label="${l}">${s}</a>`;
+let s=N(13,i=>{const p=66+i*36,q=p+9,o=300+(q-300)*1.12;return L(`M${q} 22L${o} -20M${q} 578L${o} 620M22 ${q}L-20 ${o}M578 ${q}L620 ${o}`,'#ffd644',2.5)});
+s+=R(12,18,588,588,'#0a1a66')+R(6,6,588,588,'#1129a0')+R(6,6,588,5,'#6f88ff')+R(6,6,5,588,'#6f88ff');
+s+=N(13,i=>{const p=66+i*36;return [[p,16],[p,566],[16,p],[566,p]].map(([x,y])=>R(x,y,18,18,'#ffd644')+R(x+5,y+5,8,8,'#b98d00')).join('')});
+s+=R(46,46,508,508,'none','stroke="#5a74f5" stroke-width="3"');
+s+=N(4,i=>L(`M${60+i*3} 283H540M60 ${444+i*3}H540`,'#7f95ff',1.5));
+s+=B('ai','Edge AI publications',R(60,60,290,216,'#d01c36')+N(5,r=>L(`M76 ${86+r*30}H334`,'#ff8c9b'))+N(8,c=>L(`M${90+c*33} 70V222`,'#ff8c9b'))+N(40,i=>{const x=79+i%8*33,y=75+(i/8|0)*30;return R(x+3,y+3,22,22,'#8f0c20')+R(x,y,22,22,'#ffdfe3')+R(x+5,y+5,7,7,'#d01c36')})+T(76,260,'Edge AI','#fff'));
+s+=B('pr','RISC-V projects',R(364,60,176,216,'#8fb4ff')+N(4,i=>{const x=378+i%2*78,y=74+(i/2|0)*76;return R(x+4,y+4,68,66,'#3f63c9')+R(x,y,68,66,'#eaf1ff')+R(x+7,y+7,24,34,'#1b3bd0')+N(4,j=>R(x+37,y+7+j*9,24,5,'#1b3bd0'))+R(x+7,y+47,54,11,'#d01c36')})+T(378,260,'RISC-V cores','#0b1652'));
+s+=B('rl','Reinforcement learning publications',R(60,290,200,150,'#0c7a55')+N(12,i=>R(76+i%6*28.5,302+(i/6|0)*32,24,26,[1,3].includes(i)?'#06422e':'#5cc9a0'))+L('M88 347H203V315H231','#fff',4)+`<circle cx="231" cy="315" r="8" fill="#ffd644"/>`+T(76,396,'Reinforcement','#fff')+T(76,425,'learning','#fff'));
+const f=[0,1,2,3].map(i=>306+i*26);
+s+=B('wl','Wireless publications',R(274,290,266,150,'#fff')+[[1,292],[2,372],[2,452]].map(([d,x])=>f.map((y,i)=>L(`M${x} ${y}H${x+72}M${x} ${y}L${x+72} ${f[i^d]}`,'#1b3bd0',2.5)).join('')).join('')+f.map(y=>[292,364,372,444,452,524].map(x=>`<circle cx="${x}" cy="${y}" r="4.5" fill="#d01c36"/>`).join('')).join('')+T(290,425,'Wireless','#11142a'));
+s+=B('se','Encryption publications',R(60,454,200,86,'#ffd644')+N(26,i=>R(76+i*6.5,466,i*7%5>1?4.5:2,28,'#11142a'))+T(76,527,'Encryption','#11142a'));
+s+=B('he','Health sensing publications',R(274,454,266,86,'#ffb3bd')+L('M290 484H338l8-8 8 8h10l6 6 9-28 10 38 7-16h24l8-8 8 8h26l6 6 9-28 10 38 7-16h20','#a00f28',4)+T(290,527,'Health sensing','#5c0615'));
+$('die').innerHTML=s;
+$('die').addEventListener('click',e=>{const a=e.target.closest('a'),t=a&&a.dataset.t;if(t&&t!=='pr')show(t)});
+}</script></body></html>
