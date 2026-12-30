@@ -55,24 +55,10 @@ nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a
 .two .rows li{grid-template-columns:104px minmax(0,1fr);gap:4px 20px}
 footer .mail{font:700 clamp(28px,5vw,48px)/1.15 "Saira Semi Condensed",sans-serif;overflow-wrap:anywhere}
 footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{display:flex;align-items:center;min-height:44px}
-.road{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:32px}
-.road th{text-align:left;font-family:"Saira Semi Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.25}
-.road thead th{vertical-align:bottom;padding:0 0 28px;font-size:24px;font-weight:700}.road thead th:first-child{width:19%}
-.road thead span{display:block;font:15px/1.45 "Public Sans",system-ui,sans-serif;margin-top:2px}
-.road thead svg{display:block;width:100%;margin-bottom:12px}
-.road tbody th{vertical-align:top;font-size:19px;padding:0 16px 34px 0}.road tbody th div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
-.road svg{display:block}
-.road td{position:relative;vertical-align:top;padding:54px 20px 34px 0;font-size:15px;line-height:1.45}
-.road td::before{content:"";position:absolute;left:0;right:0;top:21px;border-top:3px dashed #ffffff90}
-.road td.did::before{border-top:3px solid var(--yellow)}.road td:last-child::before{display:none}
-.road td>svg{position:absolute;left:0;top:0;width:44px;height:44px;padding:6px;border-radius:50%;background:var(--blue);border:3px solid var(--yellow);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.road td.did>svg{background:var(--yellow);stroke:#11142a}
-@media(max-width:860px){.road,.road tbody,.road tr,.road tbody th,.road td{display:block}
-.road thead tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 0;padding-bottom:36px}.road thead th{padding:0;font-size:21px}.road thead th:first-child{display:none}
-.road tbody tr{padding-bottom:30px}.road tbody th{font-size:22px;padding:0 0 16px}
-.road td{min-height:66px;padding:0 0 22px 58px}.road td::before,.road td.did::before{left:20px;right:auto;top:20px;bottom:-4px;border-top:0;border-left:3px dashed #ffffff90}.road td.did::before{border-left:3px solid var(--yellow)}.road td:last-child{padding-bottom:0}
-.road td b{display:block}}
-@media(min-width:861px){.road td b{display:none}}
+.fig{margin:28px 0 0}.fig img{display:block;width:100%;height:auto}.fig a{display:block}.fig figcaption{font-size:15px;margin-top:10px}.fig figcaption a{display:inline-flex;align-items:center;min-height:44px}
+.dom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;margin-top:22px}.dom li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}.dom h4{font:600 19px/1.25 "Saira Semi Condensed","Arial Narrow",sans-serif;margin:0 0 2px}.dom p{font-size:15px;line-height:1.45}
+#roadmap h3{font-size:28px;margin-top:48px}
+@media(max-width:860px){.dom{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.dom{grid-template-columns:minmax(0,1fr)}}
 .stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--yellow);color:#11142a;margin-top:20px}
 .stg>li{display:flex;flex-direction:column;padding:26px 24px 20px}.stg>li>ul{flex:1}.stg>li+li{border-left:2px solid #11142a30}
 .stg h4{font:700 24px/1.2 "Saira Semi Condensed","Arial Narrow",sans-serif;margin:0}.stg h4 span{display:block;font:15px/1.45 "Public Sans",system-ui,sans-serif;margin-top:4px}
@@ -100,10 +86,11 @@ footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{d
 <p>Dr. Nana Sutisna has more than 20 years of experience in IC design, digital systems, computer architecture and hardware accelerator development. His research covers AI/ML hardware, edge AI, FPGA and SoC, VLSI, IoT systems and semiconductor technology.</p>
 <p>His work focuses on energy-efficient, application-specific computing architectures: AI accelerators, RISC-V-based SoCs, FPGA-based edge computing and hardware–software co-design. Applications include autonomous systems, intelligent sensing, wireless communication and smart grids. He has taken part in national and international research collaborations in semiconductor design, smart grid and advanced computing systems.</p></div>
 <div><h3>Research interests</h3><ul class="rows" style="margin-top:12px" id="ints"></ul></div></div></section>
-<section class="band blue" id="roadmap"><div class="in"><h2>Research roadmap to 2032</h2>
-<p style="max-width:66ch">Six research topics, each proven on FPGA first, then brought together in one shared system on chip and taken into real use. Solid lines and filled icons are past and current work. Dashed lines and outlined icons are plans, which depend on funding, chip fabrication access and partners.</p>
-<table class="road"><thead><tr><th scope="col">Topic</th><th scope="col"><div id="sc-past"></div>2006–2026<span>Work so far</span></th><th scope="col"><div id="sc-fpga"></div>2027–2028<span>Prove on FPGA</span></th><th scope="col"><div id="sc-soc"></div>2029–2030<span>Integrate in silicon</span></th><th scope="col"><div id="sc-city"></div>2031–2032<span>Deploy and transfer</span></th></tr></thead><tbody id="road"></tbody></table>
-<h3 style="font-size:28px;margin-top:44px">Actions and target KPIs for each stage</h3><p style="max-width:66ch;margin-top:8px">The figures are estimated targets for each stage, not cumulative totals. TRL is technology readiness level, from 1 to 9. Energy is measured against the FPGA baseline set in Stage 1.</p>
+<section class="band blue" id="roadmap"><div class="in"><h2>Research roadmap 2027–2032: one multi-core RISC-V SoC platform</h2>
+<p style="max-width:66ch">The next stage of the research brings six domains together on one chip: a scalable, secure multi-core RISC-V system on chip with a programmable neural processing unit (NPU) and accelerators for each domain. It moves from FPGA validation to silicon, then to deployment. The plans depend on funding, chip fabrication access and partners.</p>
+<figure class="fig"><a href="roadmap.webp"><img src="roadmap.webp" width="1672" height="941" alt="Research roadmap 2027–2032 infographic. Six research domains feed a multi-core RISC-V SoC platform with an NPU, wireless, bio-signal, security and vision accelerators, shared memory and I/O. Side panels show the NPU architecture and the hardware and software framework. A timeline runs from the 2020–2026 foundation through FPGA, silicon and deployment stages, with KPIs for each."></a><figcaption><a href="roadmap.webp">Open the full-size roadmap</a></figcaption></figure>
+<h3>Six domains on one platform</h3><ul class="dom" id="dom"></ul>
+<h3>Actions and target KPIs for each stage</h3><p style="max-width:66ch;margin-top:8px">The figures are targets for each stage, not cumulative totals. TRL is technology readiness level, from 1 to 9. Energy is measured against the FPGA baseline.</p>
 <ul class="stg" id="stg"></ul></div></section>
 <section class="band" id="projects"><div class="in"><h2>Research projects</h2><div id="proj"></div></div></section>
 <section class="band blue" id="chips"><div class="in"><h2>Chip design in industry</h2><div class="axis"><span></span><div aria-hidden="true"><span>2006</span><span>2009</span><span>2012</span><span>2015</span><span>2018</span></div></div><ul class="gantt" id="gantt"></ul></div></section>
@@ -121,78 +108,30 @@ const row=([y,t,s])=>`<li><span class="yr">${y}</span><div><h3>${t}</h3>${s?`<p 
 
 put('ints',['VLSI design','Energy-efficient edge AI accelerators','Multi-core RISC-V systems on chip','Edge computing and intelligent systems','Wireless communication system design'],t=>`<li style="display:block;padding:11px 0">${t}</li>`);
 
-// Roadmap: [topic, icon tile, work so far, 2027–2028, 2029–2030, 2031–2032]; each step is [icon, text]
-const stages=['2006–2026, work so far','2027–2028, prove on FPGA','2029–2030, integrate in silicon','2031–2032, deploy and transfer'];
+// Roadmap domains: [icon, tile colour, icon colour, name, scope]
 const dot=(x,y,r=2)=>`<circle cx="${x}" cy="${y}" r="${r}"/>`,pa=d=>`<path d="${d}"/>`,box=(x,y,w,h,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/>`;
 const icons={
 net:pa('M6 6L12 12L6 18M18 6L12 12L18 18')+dot(5,5)+dot(19,5)+dot(12,12)+dot(5,19)+dot(19,19),
-sparse:box(4,4,6,6)+box(14,4,6,6)+box(4,14,6,6)+pa('M17 14V20M14 17H20'),
-wafer:pa('M6.500 19.500A9.300 9.300 0 1 1 17.500 19.500Z')+box(7.5,7,3.5,3.5)+box(13,7,3.5,3.5)+box(7.5,12.5,3.5,3.5)+box(13,12.5,3.5,3.5),
-licence:pa('M6 3H14L18 7V21H6ZM9 11H15M9 15H13'),
-cpu:box(7,7,10,10)+pa('M10 7V3M14 7V3M10 21V17M14 21V17M7 10H3M7 14H3M21 10H17M21 14H17'),
-board:box(3,5,18,14,1)+box(9,9,6,6)+pa('M9 12H6M15 12H18M12 9V7M12 15V17'),
 memory:box(3,7,18,10)+pa('M8 10V14M12 10V14M16 10V14M6 17V20M10 17V20M14 17V20M18 17V20'),
-hub:dot(12,12,3)+pa('M12 9V6M12 15V18M9 12H6M15 12H18')+dot(12,4)+dot(12,20)+dot(4,12)+dot(20,12),
 wifi:pa('M3.5 10A12.5 12.5 0 0 1 20.500 10M7 14A7.500 7.500 0 0 1 17 14')+dot(12,18.5,1),
-wave:pa('M2 12C4 3 7 3 9 12S14 21 16 12S20 5 22 9'),
-merge:pa('M3 5C12 5 9 12 16 12H21M3 19C12 19 9 12 16 12M18 9L21 12L18 15'),
-car:pa('M5.500 17H3V12L5.500 11L8 7H16L18.500 11L21 12V17H18.500M9.500 17H14.500M6 11H18')+dot(7.5,17)+dot(16.5,17),
 heart:pa('M12 20C5 15 3 12 3 8.500A4.500 4.500 0 0 1 12 7A4.500 4.500 0 0 1 21 8.500C21 12 19 15 12 20ZM6.500 11.500H9.500L11 9L13 14L14.500 11.500H17.500'),
-watch:box(6,7,12,10,2)+pa('M9 7V3H15V7M9 17V21H15V17M8.500 12H10.500L11.500 10L13 14L14 12H15.500'),
-dna:pa('M7 3C7 9 17 8 17 12S7 15 7 21M17 3C17 9 7 8 7 12S17 15 17 21M8 5H16M8 19H16M9 12H15'),
-hospital:pa('M4 21V4H20V21ZM12 7V13M9 10H15M10 21V17H14V21'),
-lock:box(5,11,14,9,1)+pa('M8 11V8A4 4 0 0 1 16 8V11M12 14.500V16.500'),
-card:box(2.5,5,19,14,2)+box(6,9,4.5,4)+pa('M13 15.500H18'),
-key:dot(7.5,12,4)+pa('M11.500 12H21V15.500M17 12V15'),
 shield:pa('M12 3L20 6V12C20 17 16 20 12 21C8 20 4 17 4 12V6ZM8.500 12L11 14.500L15.500 9.500'),
-drone:box(9,9.5,6,5,1)+pa('M9 10L6.500 8M15 10L17.500 8M9 14L6.500 16M15 14L17.500 16')+dot(5,6.5,2.5)+dot(19,6.5,2.5)+dot(5,17.5,2.5)+dot(19,17.5,2.5),
-eye:pa('M2 12C5 7.500 8 6 12 6S19 7.500 22 12C19 16.500 16 18 12 18S5 16.500 2 12Z')+dot(12,12,3),
-light:box(8,2,8,17,2)+dot(12,6,1.3)+dot(12,10.5,1.3)+dot(12,15,1.3)+pa('M12 19V22'),
-pylon:pa('M12 2L7 22M12 2L17 22M4 7H20M4 7V9.500M20 7V9.500M10 11H14M8.500 16H15.500L7 22M8.500 16L17 22')};
-const icon=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg>`;
+drone:box(9,9.5,6,5,1)+pa('M9 10L6.500 8M15 10L17.500 8M9 14L6.500 16M15 14L17.500 16')+dot(5,6.5,2.5)+dot(19,6.5,2.5)+dot(5,17.5,2.5)+dot(19,17.5,2.5)};
 const tile=(k,bg,ink)=>`<svg viewBox="-8 -8 40 40" width="44" height="44" aria-hidden="true"><rect x="-8" y="-8" width="40" height="40" fill="${bg}"/><g fill="none" stroke="${ink}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icons[k]}</g></svg>`;
-put('road',[
-['AI accelerators',['net','#d01c36','#fff'],['net','YOLO, CNN, DQN, Q-learning and keyword-spotting cores'],['sparse','Build one core for sparse inference and on-chip learning'],['wafer','Tape out the core; add transformer and spiking models'],['licence','License the core as IP to chip and device makers']],
-['RISC-V SoC and memory',['cpu','#8fb4ff','#0b1652'],['cpu','Multi-core RISC-V, edge AI SoC, energy-efficient memory'],['board','Release a multi-core RISC-V and AI platform on FPGA'],['memory','Tape out the SoC with low-energy memory for AI data'],['hub','Release the SoC as the shared platform for all topics']],
-['Wireless baseband',['wifi','#fff','#1b3bd0'],['wifi','WiMAX, WLAN, Li-Fi, underwater optical and SDR modems'],['wave','Add AI channel estimation to the OFDM processor'],['merge','Merge radio and optical links in one baseband design'],['car','Validate the links in IoT and vehicle field tests']],
-['Health and bio chips',['heart','#ffb3bd','#8f0c20'],['heart','Wearable SoC, ECG, brain–machine interface, DNA analysis'],['watch','Validate the wearable SoC on recorded ECG data'],['dna','Run ECG, neural and DNA analysis on the shared SoC'],['hospital','Pilot the wearable with a hospital partner']],
-['Secure hardware',['lock','#ffd644','#11142a'],['lock','Homomorphic encryption accelerators, Java Card'],['card','Speed up encrypted AI; finish the Java Card prototype'],['key','Add encryption and key storage blocks to the SoC'],['shield','Take the secure SoC through security certification']],
-['Autonomous and smart systems',['drone','#0c7a55','#fff'],['drone','Robots, UAVs, vehicle platoons, Bandung traffic, substations, smart metering'],['eye','Run UAV vision and substation diagnostics on FPGA'],['light','Trial at one road junction and one substation'],['pylon','Pilot traffic control and grid monitoring with partners']]
-],([t,g,...c])=>`<tr><th scope="row"><div>${tile(...g)}${t}</div></th>${c.map(([k,x],i)=>`<td${i?'':' class="did"'}>${icon(k)}<b>${stages[i]}</b>${x}</td>`).join('')}</tr>`);
-
-// Stage scenes, drawn on a 240 × 180 field; a circuit trace along the bottom joins them
-{
-const r=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`,c=(x,y,q,f,e='')=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${e}/>`,
- l=(d,s,w=3,e='')=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" ${e}/>`,p=(d,f)=>`<path d="${d}" fill="${f}"/>`,n=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join(''),
- Y='#ffd644',D='#0a1a66',M='#1129a0',B='#8fb4ff',R='#d01c36',G='#0c7a55',P='#ffb3bd';
-const trace=(a,done)=>l('M0 168H240',done?Y:'#ffffffa0',4,done?'':'stroke-dasharray="9 7"')+c(a,168,8,done?Y:'#1b3bd0',`stroke="${Y}" stroke-width="4"`);
-const past=c(112,80,70,D)+c(106,74,70,B)+`<clipPath id="waf"><circle cx="106" cy="74" r="62"/></clipPath><g clip-path="url(#waf)">${n(49,i=>{const x=41+i%7*19,y=9+(i/7|0)*19;return r(x,y,16,16,[10,17,24,31,38].includes(i)?R:[12,26,33].includes(i)?Y:i%3?'#3f63c9':'#5a7fe0')})}${p('M36 4L86 4L40 144L-10 144Z','#ffffff38')}</g>`
- +n(5,i=>r(151+i*14,96,6,10,Y)+r(151+i*14,144,6,10,Y))+r(146,108,76,42,D)+r(142,104,76,40,'#11142a')+r(142,104,76,4,'#4a5078')+c(152,124,4,'#4a5078')+r(166,118,40,4,'#fff')+r(166,127,26,4,'#a9afcb');
-const fpga=r(26,30,196,122,D)+r(18,22,196,122,G)+r(18,22,196,4,'#5cc9a0')+[[27,31],[205,31],[27,135],[205,135]].map(([x,y])=>c(x,y,4,Y)+c(x,y,1.8,D)).join('')
- +l('M78 60H46V44M78 72H40M78 84H46V112M152 60H176V48M152 72H190M152 96H176V116M94 114V130H62M108 114V134M122 114V126H150','#5cc9a0',3)
- +n(6,i=>r(83+i*11,40,5,8,Y)+r(83+i*11,108,5,8,Y)+r(72,49+i*10,8,5,Y)+r(150,49+i*10,8,5,Y))+r(82,50,72,62,D)+r(78,46,72,62,'#11142a')+r(78,46,72,4,'#4a5078')
- +n(16,i=>r(90+i%4*13,56+(i/4|0)*12,9,8,[1,6,8,15].includes(i)?R:[3,10,12].includes(i)?Y:B))
- +r(30,86,18,34,'#fff')+n(4,i=>r(34,90+i*7,10,4,'#a9afcb'))+r(178,60,24,18,'#e7e9f5')+r(182,64,16,10,'#50556f')+r(168,122,8,8,R)+r(180,122,8,8,Y)+r(192,122,8,8,'#fff');
-const lines=[R,B,'#fff',P,Y,'#5cc9a0'];
-const soc=lines.map((k,i)=>l(`M0 ${22+i*22}H${20+Math.abs(i-2.5)*6}L${52} ${52+i*10}H74`,k,4)).join('')
- +n(7,i=>r(86+i*17,12,8,14,Y)+r(86+i*17,142,8,14,Y)+r(204,30+i*17,14,8,Y)+r(66,30+i*17,12,8,Y))+r(82,30,132,124,D)+r(76,22,130,124,M)+r(76,22,130,4,'#6f88ff')
- +r(86,34,62,50,R)+n(12,i=>r(92+i%4*13,40+(i/4|0)*13,9,9,'#ffdfe3'))+r(152,34,44,50,B)+n(4,i=>r(157+i%2*18,40+(i/2|0)*20,15,16,'#fff')+r(160+i%2*18,43+(i/2|0)*20,6,10,'#1b3bd0'))
- +r(86,88,44,24,G)+l('M92 105H108V96H124','#fff',3)+r(134,88,62,24,'#fff')+l('M140 94L163 106L190 94M140 106L163 94L190 106','#1b3bd0',2.5)
- +r(86,116,44,20,Y)+n(6,i=>r(92+i*6,120,i%2?2:4,12,'#11142a'))+r(134,116,62,20,P)+l('M138 127H152L157 119L163 133L168 127H192','#a00f28',2.5);
-const city=c(178,44,26,Y)+r(4,84,30,68,M)+r(28,60,26,92,'#142fb4')+n(8,i=>r(33+i%2*10,68+(i/2|0)*14,6,8,i%3?B:Y))
- +r(62,66,72,86,D)+r(56,60,72,92,'#fff')+r(118,60,10,92,'#cfd8f7')+r(80,68,22,22,R)+r(89,71,4,16,'#fff')+r(83,77,16,4,'#fff')+n(6,i=>r(64+i%3*18,98+(i/3|0)*16,11,9,B))+r(82,132,18,20,'#1b3bd0')
- +l('M196 40L176 152M196 40L216 152M170 62H222M174 82H218M190 74H202M186 98H206M182 122H210M190 74L206 98L182 122L214 144M202 74L186 98L210 122L178 144','#0a1a66',3)+l('M170 64C140 82 132 70 128 66M222 64C230 70 236 72 240 72','#0a1a66',2)
- +r(148,112,4,40,'#11142a')+r(141,76,18,42,'#11142a')+c(150,84,5,R)+c(150,97,5,Y)+c(150,110,5,'#5cc9a0')+r(0,150,240,8,D)
- +p('M14 150V138L24 134L32 122H56L66 134L76 138V150Z',R)+p('M34 126H43V134H28ZM47 126H54L60 134H47Z','#dfe8ff')+c(28,150,7,'#11142a')+c(62,150,7,'#11142a')+c(28,150,3,'#a9afcb')+c(62,150,3,'#a9afcb');
-[['past',past,1,'A silicon wafer and a packaged chip'],['fpga',fpga,0,'An FPGA development board'],['soc',soc,0,'Six topic lines entering one shared chip'],['city',city,0,'A city with a hospital, traffic light, connected car and power pylon']]
- .forEach(([k,a,d,t])=>$('sc-'+k).innerHTML=`<svg viewBox="0 0 240 180" role="img" aria-label="${t}">${a}${trace(12,d)}</svg>`);
-}
+put('dom',[
+['net','#d01c36','#fff','AI accelerators','CNN and YOLO, transformer and spiking models, on-chip learning'],
+['memory','#8fb4ff','#0b1652','Memory and system','Shared, low-energy, scalable memory'],
+['wifi','#fff','#1b3bd0','Wireless baseband','OFDM, WiMAX and WLAN, Li-Fi, underwater links'],
+['heart','#ffb3bd','#8f0c20','Health and bio chips','ECG, brain–computer interface, DNA analysis'],
+['shield','#ffd644','#11142a','Secure hardware','Cryptography, homomorphic encryption, Java Card'],
+['drone','#0c7a55','#fff','Autonomous systems','Vision, UAVs, robotics, traffic, substations']
+],([k,b,f,t,x])=>`<li>${tile(k,b,f)}<div><h4>${t}</h4><p>${x}</p></div></li>`);
 
 // Stages: [years, name, actions, TRL reached, target KPIs]
 put('stg',[
-['2027–2028','Stage 1: prove on FPGA',['Prove the designs on FPGA prototypes','Validate the wearable SoC on recorded ECG data','Finish the Java Card prototype'],[3,4],[['Working hardware','5 FPGA prototypes'],['Energy per AI inference','Baseline set'],['Q1/Q2 journal papers','8'],['Patents','2 filed'],['Master’s and PhD graduates','6']]],
-['2029–2030','Stage 2: integrate in silicon',['Tape out two test chips: the AI core and the RISC-V SoC','Bring the six topics together on the shared SoC','Run first trials at one road junction and one substation'],[5,6],[['Working hardware','2 test chips'],['Energy per AI inference','3× lower'],['Q1/Q2 journal papers','10'],['Patents','3 filed'],['Master’s and PhD graduates','8']]],
-['2031–2032','Stage 3: deploy and transfer',['Release the SoC as the shared platform and license the AI core','Run three pilots: hospital wearable, traffic control and grid monitoring','Take the secure SoC through security certification'],[7,8],[['Working hardware','1 full SoC, 3 pilots'],['Energy per AI inference','5× lower'],['Q1/Q2 journal papers','10'],['Patents and licences','2 filed, 1 licensed'],['Master’s and PhD graduates','10']]]
+['2027–2028','Stage 1: prove on FPGA',['Prove the multi-core RISC-V SoC and NPU on FPGA','Validate the wearable SoC on recorded ECG data','Finish the Java Card prototype'],[5,6],[['Working hardware','SoC on FPGA'],['Energy per AI inference','Baseline set'],['Q1/Q2 journal papers','10'],['Patents','3 filed'],['Master’s and PhD graduates','8']]],
+['2029–2030','Stage 2: integrate in silicon',['Tape out the SoC test chip with its NPU','Integrate the domain accelerators on the shared platform','Run first trials at one road junction and one substation'],[6,7],[['Working hardware','Test chip tape-out'],['Energy per AI inference','3× lower'],['Q1/Q2 journal papers','10'],['Patents','3 filed'],['Master’s and PhD graduates','8']]],
+['2031–2032','Stage 3: deploy and transfer',['Release the full SoC and license the technology to industry','Run three pilots: hospital wearable, traffic control and grid monitoring','Take the secure SoC through security certification'],[7,8],[['Working hardware','1 full SoC, 3 pilots'],['Energy per AI inference','5× lower'],['Q1/Q2 journal papers','10'],['Patents and licences','2 filed, 1 licensed'],['Master’s and PhD graduates','10']]]
 ],([y,n,a,t,k])=>`<li><h4>${y}<span>${n}</span></h4><h5>Actions</h5><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul><h5>Target KPIs</h5><div class="trl" aria-hidden="true">${Array.from({length:9},(_,i)=>`<i${i<t[1]?' class="on"':''}></i>`).join('')}</div><dl><div style="border:0"><dt>Technology readiness</dt><dd>TRL ${t[0]}–${t[1]}</dd></div>${k.map(([m,v])=>`<div><dt>${m}</dt><dd>${v}</dd></div>`).join('')}</dl></li>`);
 
 // Projects: [English title, programme, role, original Indonesian title if any]
