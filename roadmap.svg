@@ -1,0 +1,539 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1030" width="1680" height="1030"><title>Research roadmap 2027–2032: multi-core RISC-V SoC platform</title><style>@font-face{font-family:sa6;src:url(data:font/woff2;base64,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) format("woff2")}.sa6{font-family:sa6,"Arial Narrow",Arial,sans-serif}@font-face{font-family:sa7;src:url(data:font/woff2;base64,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) format("woff2")}.sa7{font-family:sa7,"Arial Narrow",Arial,sans-serif}@font-face{font-family:ps5;src:url(data:font/woff2;base64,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) format("woff2")}.ps5{font-family:ps5,"Arial Narrow",Arial,sans-serif}</style>
+<rect x="0" y="0" width="1680" height="1030" rx="0" fill="#ffffff"/>
+<text class="sa7" x="40" y="38" font-size="23.0" fill="#0a1a66" text-anchor="start">Institut</text>
+<text class="sa7" x="40" y="62" font-size="23.0" fill="#0a1a66" text-anchor="start">Teknologi</text>
+<text class="sa7" x="40" y="86" font-size="23.0" fill="#0a1a66" text-anchor="start">Bandung</text>
+<rect x="158" y="18" width="3" height="72" rx="0" fill="#8fb4ff"/>
+<text class="sa7" x="184" y="54" font-size="46.0" fill="#0a1a66" text-anchor="start">Research Roadmap 2027–2032:</text>
+<text class="sa7" x="800.968" y="54" font-size="46.0" fill="#1b3bd0" text-anchor="start">Multi-Core RISC-V SoC Platform</text>
+<text class="ps5" x="184" y="86" font-size="19.0" fill="#11142a" text-anchor="start">A unified, scalable and secure multi-core RISC-V SoC platform with a programmable NPU and domain accelerators, from FPGA validation to silicon deployment.</text>
+<path d="M40 106H421L449 154L421 202H40Z" fill="#dfe8ff" />
+<text class="sa7" x="62" y="130" font-size="24.0" fill="#0a1a66" text-anchor="start">Foundation</text>
+<text class="sa6" x="62" y="156" font-size="22.0" fill="#0a1a66" text-anchor="start">2020–2026</text>
+<text class="ps5" x="62" y="175" font-size="16.0" fill="#0a1a66" text-anchor="start">Proven accelerators</text>
+<text class="ps5" x="62" y="193" font-size="16.0" fill="#0a1a66" text-anchor="start">and RISC-V technology</text>
+<path d="M437 106H818L846 154L818 202H437L465 154Z" fill="#3d63e6" />
+<text class="sa7" x="485" y="136" font-size="24.0" fill="#ffffff" text-anchor="start">Stage 1</text>
+<text class="sa6" x="485" y="162" font-size="22.0" fill="#ffffff" text-anchor="start">2027–2028</text>
+<text class="ps5" x="485" y="187" font-size="16.0" fill="#ffffff" text-anchor="start">Prove on FPGA</text>
+<path d="M834 106H1215L1243 154L1215 202H834L862 154Z" fill="#1b3bd0" />
+<text class="sa7" x="882" y="136" font-size="24.0" fill="#ffffff" text-anchor="start">Stage 2</text>
+<text class="sa6" x="882" y="162" font-size="22.0" fill="#ffffff" text-anchor="start">2029–2030</text>
+<text class="ps5" x="882" y="187" font-size="16.0" fill="#ffffff" text-anchor="start">Integrate in silicon</text>
+<path d="M1231 106H1612L1640 154L1612 202H1231L1259 154Z" fill="#0a1a66" />
+<text class="sa7" x="1279" y="136" font-size="24.0" fill="#ffffff" text-anchor="start">Stage 3</text>
+<text class="sa6" x="1279" y="162" font-size="22.0" fill="#ffffff" text-anchor="start">2031–2032</text>
+<text class="ps5" x="1279" y="187" font-size="16.0" fill="#ffffff" text-anchor="start">Deploy and transfer</text>
+<rect x="252" y="122" width="126" height="70" rx="0" fill="#0a1a66"/>
+<rect x="247" y="116" width="126" height="70" rx="0" fill="#0c7a55"/>
+<rect x="247" y="116" width="126" height="3" rx="0" fill="#5cc9a0"/>
+<path d="M262 128H284M262 140H284M262 164H284M340 130H360M340 150H360V172H346" fill="none" stroke="#5cc9a0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="286" y="126" width="48" height="48" rx="1" fill="#ffd644"/>
+<rect x="290" y="130" width="40" height="40" rx="0" fill="#11142a"/>
+<rect x="295" y="135" width="8" height="8" rx="0" fill="#8fb4ff"/>
+<rect x="306" y="135" width="8" height="8" rx="0" fill="#ffd644"/>
+<rect x="317" y="135" width="8" height="8" rx="0" fill="#d01c36"/>
+<rect x="295" y="146" width="8" height="8" rx="0" fill="#8fb4ff"/>
+<rect x="306" y="146" width="8" height="8" rx="0" fill="#ffd644"/>
+<rect x="317" y="146" width="8" height="8" rx="0" fill="#d01c36"/>
+<rect x="295" y="157" width="8" height="8" rx="0" fill="#8fb4ff"/>
+<rect x="306" y="157" width="8" height="8" rx="0" fill="#ffd644"/>
+<rect x="317" y="157" width="8" height="8" rx="0" fill="#d01c36"/>
+<rect x="253" y="128" width="9" height="28" rx="0" fill="#ffffff"/>
+<rect x="352" y="120" width="16" height="10" rx="0" fill="#dfe8ff"/>
+<circle cx="256" cy="178" r="3" fill="#ffd644"/>
+<circle cx="364" cy="178" r="3" fill="#ffd644"/>
+<rect x="692" y="128" width="84" height="60" rx="0" fill="#0a1a66"/>
+<rect x="696" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="132" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="706.667" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="138.667" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="717.333" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="145.333" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="728" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="152" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="738.667" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="158.667" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="749.333" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="165.333" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="760" y="118" width="4" height="72" rx="0" fill="#ffd644"/>
+<rect x="682" y="172" width="96" height="4" rx="0" fill="#ffd644"/>
+<rect x="688" y="124" width="84" height="60" rx="2" fill="#11142a"/>
+<rect x="688" y="124" width="84" height="3" rx="0" fill="#4a5078"/>
+<text class="sa7" x="730" y="161" font-size="22.0" fill="#ffffff" text-anchor="middle">FPGA</text>
+<clipPath id="w"><circle cx="1132" cy="154" r="42"/></clipPath>
+<circle cx="1136" cy="158" r="45" fill="#0a1a66"/>
+<circle cx="1132" cy="154" r="45" fill="#8fb4ff"/>
+<g clip-path="url(#w)">
+<rect x="1084" y="106" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1098" y="106" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1112" y="106" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1126" y="106" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1140" y="106" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1154" y="106" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1168" y="106" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1084" y="120" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1098" y="120" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1112" y="120" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1126" y="120" width="12" height="12" rx="0" fill="#d01c36"/>
+<rect x="1140" y="120" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1154" y="120" width="12" height="12" rx="0" fill="#ffd644"/>
+<rect x="1168" y="120" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1084" y="134" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1098" y="134" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1112" y="134" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1126" y="134" width="12" height="12" rx="0" fill="#d01c36"/>
+<rect x="1140" y="134" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1154" y="134" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1168" y="134" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1084" y="148" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1098" y="148" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1112" y="148" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1126" y="148" width="12" height="12" rx="0" fill="#d01c36"/>
+<rect x="1140" y="148" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1154" y="148" width="12" height="12" rx="0" fill="#ffd644"/>
+<rect x="1168" y="148" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1084" y="162" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1098" y="162" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1112" y="162" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1126" y="162" width="12" height="12" rx="0" fill="#d01c36"/>
+<rect x="1140" y="162" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1154" y="162" width="12" height="12" rx="0" fill="#ffd644"/>
+<rect x="1168" y="162" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1084" y="176" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1098" y="176" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1112" y="176" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1126" y="176" width="12" height="12" rx="0" fill="#d01c36"/>
+<rect x="1140" y="176" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1154" y="176" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1168" y="176" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1084" y="190" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1098" y="190" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1112" y="190" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1126" y="190" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<rect x="1140" y="190" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1154" y="190" width="12" height="12" rx="0" fill="#3f63c9"/>
+<rect x="1168" y="190" width="12" height="12" rx="0" fill="#5a7fe0"/>
+<path d="M1090 100H1118L1092 210H1064Z" fill="#ffffff" opacity=".22"/>
+</g>
+<rect x="1494" y="126" width="104" height="64" rx="0" fill="#0a1a66"/>
+<rect x="1498" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="130" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1510" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="136.286" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1522" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="142.571" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1534" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="148.857" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1546" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="155.143" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1558" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="161.429" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1570" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="167.714" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1582" y="116" width="4" height="76" rx="0" fill="#ffd644"/>
+<rect x="1484" y="174" width="116" height="4" rx="0" fill="#ffd644"/>
+<rect x="1490" y="122" width="104" height="64" rx="2" fill="#1129a0"/>
+<rect x="1490" y="122" width="104" height="3" rx="0" fill="#4a5078"/>
+<text class="sa7" x="1542" y="150" font-size="20.0" fill="#ffffff" text-anchor="middle">RISC-V</text>
+<text class="sa7" x="1542" y="173" font-size="20.0" fill="#ffd644" text-anchor="middle">SoC</text>
+<rect x="40" y="222" width="362" height="528" rx="12" fill="#f3f6ff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M40 268V234Q40 222 52 222H390Q402 222 402 234V268Z" fill="#0a1a66" />
+<text class="sa7" x="58" y="253" font-size="19.7" fill="#ffffff" text-anchor="start">From research domains to accelerators</text>
+<path d="M392 313H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="278" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="287" width="52" height="52" rx="6" fill="#d01c36"/>
+<g transform="translate(66 295) scale(1.5)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6L12 12L6 18M18 6L12 12L18 18"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></g>
+<text class="sa7" x="120" y="301" font-size="19.0" fill="#0a1a66" text-anchor="start">AI accelerators</text>
+<text class="ps5" x="120" y="320" font-size="14.0" fill="#11142a" text-anchor="start">CNN/YOLO, transformer,</text>
+<text class="ps5" x="120" y="338" font-size="14.0" fill="#11142a" text-anchor="start">spiking, on-chip learning</text>
+<path d="M392 391H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="356" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="365" width="52" height="52" rx="6" fill="#8fb4ff"/>
+<g transform="translate(66 373) scale(1.5)" fill="none" stroke="#0a1a66" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="10" rx="0"/><path d="M8 10V14M12 10V14M16 10V14M6 17V20M10 17V20M14 17V20M18 17V20"/></g>
+<text class="sa7" x="120" y="379" font-size="19.0" fill="#0a1a66" text-anchor="start">Memory and system</text>
+<text class="ps5" x="120" y="398" font-size="14.0" fill="#11142a" text-anchor="start">Shared memory,</text>
+<text class="ps5" x="120" y="416" font-size="14.0" fill="#11142a" text-anchor="start">low-energy, scalable</text>
+<path d="M392 469H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="434" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="443" width="52" height="52" rx="6" fill="#1b3bd0"/>
+<g transform="translate(66 451) scale(1.5)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9L7.5 21M12 9L16.5 21M9.3 17H14.7M7.5 4.500A6.500 6.500 0 0 0 7.5 11.500M16.500 4.500A6.500 6.500 0 0 1 16.500 11.500M4.500 2A11 11 0 0 0 4.500 14M19.500 2A11 11 0 0 1 19.500 14"/><circle cx="12" cy="8" r="1.5"/></g>
+<text class="sa7" x="120" y="457" font-size="19.0" fill="#0a1a66" text-anchor="start">Wireless baseband</text>
+<text class="ps5" x="120" y="476" font-size="14.0" fill="#11142a" text-anchor="start">OFDM, WiMAX/WLAN,</text>
+<text class="ps5" x="120" y="494" font-size="14.0" fill="#11142a" text-anchor="start">Li-Fi, underwater</text>
+<path d="M392 547H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="512" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="521" width="52" height="52" rx="6" fill="#ffb3bd"/>
+<g transform="translate(66 529) scale(1.5)" fill="none" stroke="#8f0c20" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7A4.5 4.5 0 0 1 21 8.5C21 12 19 15 12 20ZM6.5 11.5H9.5L11 9L13 14L14.5 11.5H17.5"/></g>
+<text class="sa7" x="120" y="535" font-size="19.0" fill="#0a1a66" text-anchor="start">Health and bio chips</text>
+<text class="ps5" x="120" y="554" font-size="14.0" fill="#11142a" text-anchor="start">ECG, BCI,</text>
+<text class="ps5" x="120" y="572" font-size="14.0" fill="#11142a" text-anchor="start">DNA analysis</text>
+<path d="M392 625H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="590" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="599" width="52" height="52" rx="6" fill="#ffd644"/>
+<g transform="translate(66 607) scale(1.5)" fill="none" stroke="#11142a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L20 6V12C20 17 16 20 12 21C8 20 4 17 4 12V6ZM8.5 12L11 14.5L15.5 9.5"/></g>
+<text class="sa7" x="120" y="613" font-size="19.0" fill="#0a1a66" text-anchor="start">Secure hardware</text>
+<text class="ps5" x="120" y="632" font-size="14.0" fill="#11142a" text-anchor="start">Crypto, homomorphic,</text>
+<text class="ps5" x="120" y="650" font-size="14.0" fill="#11142a" text-anchor="start">Java Card</text>
+<path d="M392 703H420" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="50" y="668" width="342" height="70" rx="8" fill="#ffffff" stroke="#b9ccff" stroke-width="1.5"/>
+<rect x="58" y="677" width="52" height="52" rx="6" fill="#0c7a55"/>
+<g transform="translate(66 685) scale(1.5)" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9.5" width="6" height="5" rx="1"/><path d="M9 10L6.5 8M15 10L17.5 8M9 14L6.5 16M15 14L17.5 16"/><circle cx="5" cy="6.5" r="2.5"/><circle cx="19" cy="6.5" r="2.5"/><circle cx="5" cy="17.5" r="2.5"/><circle cx="19" cy="17.5" r="2.5"/></g>
+<text class="sa7" x="120" y="691" font-size="19.0" fill="#0a1a66" text-anchor="start">Autonomous systems</text>
+<text class="ps5" x="120" y="710" font-size="14.0" fill="#11142a" text-anchor="start">Vision, UAV, robotics,</text>
+<text class="ps5" x="120" y="728" font-size="14.0" fill="#11142a" text-anchor="start">traffic, substations</text>
+<path d="M420 313V703" fill="none" stroke="#1b3bd0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M420 492H436V474L464 508L436 542V524H420Z" fill="#1b3bd0" />
+<rect x="306" y="286" width="78" height="54" rx="5" fill="#bcd3ff"/>
+<rect x="306" y="322" width="78" height="18" rx="0" fill="#50556f"/>
+<rect x="310" y="294" width="18" height="28" rx="0" fill="#1129a0"/>
+<rect x="364" y="300" width="16" height="22" rx="0" fill="#3f63c9"/>
+<rect x="333" y="316" width="24" height="10" rx="3" fill="#d01c36"/>
+<rect x="338" y="310" width="14" height="8" rx="2" fill="#d01c36"/>
+<circle cx="339" cy="327" r="3" fill="#11142a"/>
+<circle cx="351" cy="327" r="3" fill="#11142a"/>
+<rect x="329" y="305" width="32" height="28" rx="0" fill="none" stroke="#ffd644" stroke-width="2"/>
+<rect x="366" y="314" width="11" height="19" rx="0" fill="none" stroke="#5cc9a0" stroke-width="2"/>
+<circle cx="371.5" cy="318" r="2.5" fill="#11142a"/>
+<rect x="369.5" y="321" width="4" height="10" rx="0" fill="#11142a"/>
+<rect x="306" y="364" width="78" height="54" rx="5" fill="#1129a0"/>
+<path d="M345 383L372 396L345 409L318 396Z" fill="#0a1a66" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M345 375L372 388L345 401L318 388Z" fill="#3d63e6" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M345 367L372 380L345 393L318 380Z" fill="#8fb4ff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="306" y="442" width="78" height="54" rx="5" fill="#0a1a66"/>
+<path d="M312 469C317 439 322 439 327 469S337 499 342 469S349 449 353 469S361 489 365 469S373 457 378 469" fill="none" stroke="#8fb4ff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="306" y="520" width="78" height="54" rx="5" fill="#11142a"/>
+<path d="M312 550H326L330 544L334 550H339L344 529L350 566L355 550H362L366 544L370 550H378" fill="none" stroke="#5cc9a0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="306" y="598" width="78" height="54" rx="5" fill="#dfe8ff"/>
+<rect x="315" y="607" width="60" height="38" rx="5" fill="#1129a0"/>
+<rect x="322" y="615" width="18" height="14" rx="2" fill="#ffd644"/>
+<path d="M322 622H340M331 615V629" fill="none" stroke="#b98d00" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="322" y="635" width="30" height="3" rx="0" fill="#8fb4ff"/>
+<rect x="358" y="635" width="10" height="3" rx="0" fill="#8fb4ff"/>
+<rect x="306" y="676" width="78" height="54" rx="5" fill="#bcd3ff"/>
+<path d="M324 696L338 703M366 696L352 703" fill="none" stroke="#11142a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="313" y="690" width="23" height="4" rx="2" fill="#11142a"/>
+<rect x="354" y="690" width="23" height="4" rx="2" fill="#11142a"/>
+<rect x="334" y="698" width="22" height="13" rx="4" fill="#11142a"/>
+<circle cx="345" cy="713" r="4.5" fill="#d01c36" stroke="#11142a" stroke-width="2"/>
+<path d="M336 711L331 720M354 711L359 720" fill="none" stroke="#11142a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="464" y="232" width="704" height="518" rx="20" fill="#ffd644"/>
+<rect x="471" y="239" width="690" height="504" rx="15" fill="#0a1a66"/>
+<rect x="480" y="262" width="672" height="472" rx="10" fill="#f3f6ff"/>
+<rect x="556" y="218" width="520" height="44" rx="14" fill="#0a1a66" stroke="#ffd644" stroke-width="4"/>
+<text class="sa7" x="816" y="249" font-size="28.0" fill="#ffd644" text-anchor="middle">Multi-core RISC-V SoC platform</text>
+<rect x="492" y="274" width="140" height="66" rx="7" fill="#1b3bd0"/>
+<rect x="492" y="274" width="140" height="4" rx="2" fill="#8fb4ff"/>
+<text class="sa7" x="562" y="300" font-size="20.0" fill="#ffffff" text-anchor="middle">RISC-V Core 0</text>
+<text class="ps5" x="562" y="325" font-size="16.0" fill="#ffffff" text-anchor="middle">General</text>
+<path d="M562 350L562 356" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M562 364L555 356L569 356Z" fill="#0a1a66" />
+<path d="M562 342L555 350L569 350Z" fill="#0a1a66" />
+<rect x="648" y="274" width="140" height="66" rx="7" fill="#1b3bd0"/>
+<rect x="648" y="274" width="140" height="4" rx="2" fill="#8fb4ff"/>
+<text class="sa7" x="718" y="300" font-size="20.0" fill="#ffffff" text-anchor="middle">RISC-V Core 1</text>
+<text class="ps5" x="718" y="325" font-size="16.0" fill="#ffffff" text-anchor="middle">Real-time</text>
+<path d="M718 350L718 356" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M718 364L711 356L725 356Z" fill="#0a1a66" />
+<path d="M718 342L711 350L725 350Z" fill="#0a1a66" />
+<rect x="804" y="274" width="140" height="66" rx="7" fill="#1b3bd0"/>
+<rect x="804" y="274" width="140" height="4" rx="2" fill="#8fb4ff"/>
+<text class="sa7" x="874" y="300" font-size="20.0" fill="#ffffff" text-anchor="middle">RISC-V Core 2</text>
+<text class="ps5" x="874" y="325" font-size="16.0" fill="#ffffff" text-anchor="middle">AI/edge</text>
+<path d="M874 350L874 356" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M874 364L867 356L881 356Z" fill="#0a1a66" />
+<path d="M874 342L867 350L881 350Z" fill="#0a1a66" />
+<rect x="1000" y="274" width="140" height="66" rx="7" fill="#1b3bd0"/>
+<rect x="1000" y="274" width="140" height="4" rx="2" fill="#8fb4ff"/>
+<text class="sa7" x="1070" y="300" font-size="20.0" fill="#ffffff" text-anchor="middle">RISC-V Core N</text>
+<text class="ps5" x="1070" y="325" font-size="16.0" fill="#ffffff" text-anchor="middle">Scalable</text>
+<path d="M1070 350L1070 356" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M1070 364L1063 356L1077 356Z" fill="#0a1a66" />
+<path d="M1070 342L1063 350L1077 350Z" fill="#0a1a66" />
+<circle cx="960" cy="307" r="3.5" fill="#0a1a66"/>
+<circle cx="972" cy="307" r="3.5" fill="#0a1a66"/>
+<circle cx="984" cy="307" r="3.5" fill="#0a1a66"/>
+<rect x="492" y="365" width="648" height="30" rx="6" fill="#1129a0"/>
+<text class="sa7" x="816" y="386" font-size="19.0" fill="#ffffff" text-anchor="middle">On-chip interconnect (NoC / AXI)</text>
+<path d="M543 404L543 408" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M543 416L536 408L550 408Z" fill="#0a1a66" />
+<path d="M543 396L536 404L550 404Z" fill="#0a1a66" />
+<path d="M816 404L816 408" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M816 416L809 408L823 408Z" fill="#0a1a66" />
+<path d="M816 396L809 404L823 404Z" fill="#0a1a66" />
+<path d="M1089 404L1089 408" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M1089 416L1082 408L1096 408Z" fill="#0a1a66" />
+<path d="M1089 396L1082 404L1096 404Z" fill="#0a1a66" />
+<rect x="492" y="417" width="102" height="232" rx="7" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="543" y="436" font-size="17.0" fill="#0a1a66" text-anchor="middle">System</text>
+<text class="sa7" x="543" y="453" font-size="17.0" fill="#0a1a66" text-anchor="middle">services</text>
+<rect x="498" y="461" width="90" height="33.6" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="543" y="482.8" font-size="15.0" fill="#11142a" text-anchor="middle">DMA</text>
+<rect x="498" y="498.6" width="90" height="33.6" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="543" y="520.4" font-size="15.0" fill="#11142a" text-anchor="middle">Interrupt</text>
+<rect x="498" y="536.2" width="90" height="33.6" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="543" y="558" font-size="15.0" fill="#11142a" text-anchor="middle">Timer</text>
+<rect x="498" y="573.8" width="90" height="33.6" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="543" y="589.6" font-size="15.0" fill="#11142a" text-anchor="middle">PMU</text>
+<text class="ps5" x="543" y="603.6" font-size="13.0" fill="#11142a" text-anchor="middle">power mgmt</text>
+<rect x="498" y="611.4" width="90" height="33.6" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="543" y="633.2" font-size="15.0" fill="#11142a" text-anchor="middle">Debug/trace</text>
+<rect x="1038" y="417" width="102" height="232" rx="7" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1089" y="436" font-size="17.0" fill="#0a1a66" text-anchor="middle">Memory</text>
+<text class="sa7" x="1089" y="453" font-size="17.0" fill="#0a1a66" text-anchor="middle">hierarchy</text>
+<rect x="1044" y="461" width="90" height="43" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="1089" y="481.5" font-size="15.0" fill="#11142a" text-anchor="middle">L1 I/D cache</text>
+<text class="ps5" x="1089" y="495.5" font-size="13.0" fill="#11142a" text-anchor="middle">per core</text>
+<rect x="1044" y="508" width="90" height="43" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="1089" y="528.5" font-size="15.0" fill="#11142a" text-anchor="middle">L2 cache</text>
+<text class="ps5" x="1089" y="542.5" font-size="13.0" fill="#11142a" text-anchor="middle">shared</text>
+<rect x="1044" y="555" width="90" height="43" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="1089" y="575.5" font-size="13.9" fill="#11142a" text-anchor="middle">On-chip SRAM</text>
+<text class="ps5" x="1089" y="589.5" font-size="13.0" fill="#11142a" text-anchor="middle">buffer</text>
+<rect x="1044" y="602" width="90" height="43" rx="4" fill="#ffffff" stroke="#b9ccff" stroke-width="1.2"/>
+<text class="sa6" x="1089" y="622.5" font-size="15.0" fill="#11142a" text-anchor="middle">DRAM ctrl.</text>
+<text class="ps5" x="1089" y="636.5" font-size="13.0" fill="#11142a" text-anchor="middle">LPDDR</text>
+<path d="M595 540L599 540" fill="none" stroke="#0a1a66" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M607 540L599 533L599 547Z" fill="#0a1a66" />
+<path d="M1025 540L1029 540" fill="none" stroke="#0a1a66" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M1037 540L1029 533L1029 547Z" fill="#0a1a66" />
+<rect x="608" y="417" width="416" height="232" rx="8" fill="#1b3bd0"/>
+<text class="sa7" x="816" y="438" font-size="18.0" fill="#ffffff" text-anchor="middle">Domain accelerators (configurable)</text>
+<rect x="616" y="448" width="172" height="193" rx="7" fill="#46309c" stroke="#ffd644" stroke-width="3"/>
+<rect x="624" y="456" width="28" height="20" rx="4" fill="#ffd644"/>
+<text class="sa7" x="638" y="472" font-size="16.0" fill="#11142a" text-anchor="middle">AI</text>
+<text class="sa7" x="660" y="472" font-size="18.0" fill="#ffffff" text-anchor="start">NPU</text>
+<text class="ps5" x="702" y="491" font-size="14.0" fill="#ffffff" text-anchor="middle">Neural processing unit</text>
+<rect x="624" y="498" width="156" height="32" rx="4" fill="#e4dcfb"/>
+<text class="sa6" x="702" y="512" font-size="15.0" fill="#11142a" text-anchor="middle">Systolic array</text>
+<text class="ps5" x="702" y="526" font-size="13.0" fill="#11142a" text-anchor="middle">MAC engine</text>
+<rect x="624" y="533" width="156" height="32" rx="4" fill="#e4dcfb"/>
+<text class="sa6" x="702" y="547" font-size="15.0" fill="#11142a" text-anchor="middle">On-chip buffer</text>
+<text class="ps5" x="702" y="561" font-size="13.0" fill="#11142a" text-anchor="middle">weights, features</text>
+<rect x="624" y="568" width="156" height="32" rx="4" fill="#e4dcfb"/>
+<text class="sa6" x="702" y="589" font-size="15.0" fill="#11142a" text-anchor="middle">Activation, pooling</text>
+<rect x="624" y="603" width="156" height="32" rx="4" fill="#e4dcfb"/>
+<text class="sa6" x="702" y="617" font-size="15.0" fill="#11142a" text-anchor="middle">Quantization</text>
+<text class="ps5" x="702" y="631" font-size="13.0" fill="#11142a" text-anchor="middle">INT8/INT16/FP16</text>
+<rect x="796" y="448" width="107" height="68" rx="6" fill="#d3e2ff"/>
+<g transform="translate(800 468) scale(1.125)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9L7.5 21M12 9L16.5 21M9.3 17H14.7M7.5 4.500A6.500 6.500 0 0 0 7.5 11.500M16.500 4.500A6.500 6.500 0 0 1 16.500 11.500M4.500 2A11 11 0 0 0 4.500 14M19.500 2A11 11 0 0 1 19.500 14"/><circle cx="12" cy="8" r="1.5"/></g>
+<text class="sa7" x="865" y="469" font-size="15.0" fill="#11142a" text-anchor="middle">Wireless</text>
+<text class="sa7" x="865" y="486" font-size="15.0" fill="#11142a" text-anchor="middle">baseband</text>
+<text class="ps5" x="865" y="504" font-size="13.0" fill="#11142a" text-anchor="middle">OFDM/SDR</text>
+<rect x="909" y="448" width="107" height="68" rx="6" fill="#ffd9de"/>
+<g transform="translate(913 468) scale(1.125)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7A4.5 4.5 0 0 1 21 8.5C21 12 19 15 12 20ZM6.5 11.5H9.5L11 9L13 14L14.5 11.5H17.5"/></g>
+<text class="sa7" x="978" y="469" font-size="15.0" fill="#11142a" text-anchor="middle">Bio-signal</text>
+<text class="sa7" x="978" y="486" font-size="15.0" fill="#11142a" text-anchor="middle">accelerator</text>
+<text class="ps5" x="978" y="504" font-size="13.0" fill="#11142a" text-anchor="middle">ECG/DNA</text>
+<rect x="796" y="521" width="107" height="68" rx="6" fill="#fff1b8"/>
+<g transform="translate(800 541) scale(1.125)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1"/><path d="M8 11V8A4 4 0 0 1 16 8V11M12 14.5V16.5"/></g>
+<text class="sa7" x="865" y="542" font-size="15.0" fill="#11142a" text-anchor="middle">Security</text>
+<text class="sa7" x="865" y="559" font-size="15.0" fill="#11142a" text-anchor="middle">accelerator</text>
+<text class="ps5" x="865" y="577" font-size="13.0" fill="#11142a" text-anchor="middle">Crypto/Java</text>
+<rect x="909" y="521" width="107" height="68" rx="6" fill="#cdf0e1"/>
+<g transform="translate(913 541) scale(1.125)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12C5 7.5 8 6 12 6S19 7.5 22 12C19 16.5 16 18 12 18S5 16.5 2 12Z"/><circle cx="12" cy="12" r="3"/></g>
+<text class="sa7" x="978" y="542" font-size="13.3" fill="#11142a" text-anchor="middle">Autonomous</text>
+<text class="sa7" x="978" y="559" font-size="15.0" fill="#11142a" text-anchor="middle">vision</text>
+<text class="ps5" x="978" y="577" font-size="11.8" fill="#11142a" text-anchor="middle">Vision/SLAM</text>
+<rect x="796" y="594" width="220" height="47" rx="6" fill="#e4dcfb"/>
+<g transform="translate(812 603) scale(1.20833)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.5"/><path d="M12 2.500V5.500M12 18.500V21.500M2.500 12H5.500M18.500 12H21.500M5.300 5.300L7.400 7.400M16.600 16.600L18.700 18.700M18.700 5.300L16.600 7.400M7.400 16.600L5.300 18.700"/></g>
+<text class="sa7" x="924" y="614" font-size="16.0" fill="#11142a" text-anchor="middle">Others</text>
+<text class="ps5" x="924" y="632" font-size="14.0" fill="#11142a" text-anchor="middle">future extension</text>
+<rect x="492" y="657" width="648" height="70" rx="7" fill="#e4dcfb" stroke="#46309c" stroke-width="1.5"/>
+<path d="M492 678V664Q492 657 499 657H1133Q1140 657 1140 664V678Z" fill="#46309c" />
+<text class="sa7" x="816" y="673" font-size="16.0" fill="#ffffff" text-anchor="middle">I/O and connectivity</text>
+<g transform="translate(526 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="8" rx="0"/><path d="M6 15V18M9 15V18M12 15V18M16 15V18M6 11H12"/></g>
+<text class="sa6" x="538.3" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">PCIe</text>
+<path d="M584.6 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(618.6 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M9.500 6.500L12 3.500L14.500 6.500M12 16L7 13V10M12 14L17 11V8.500"/><circle cx="12" cy="20" r="1.6"/><circle cx="7" cy="9" r="1.4"/><rect x="15.7" y="5.7" width="2.6" height="2.6" rx="0"/></g>
+<text class="sa6" x="630.9" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">USB</text>
+<path d="M677.2 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(711.2 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="15" rx="1"/><path d="M7 15V10H9V8H15V10H17V15ZM9.500 15V13M12 15V13M14.500 15V13"/></g>
+<text class="sa6" x="723.5" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">Ethernet</text>
+<path d="M769.8 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(803.8 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10A12.5 12.5 0 0 1 20.5 10M7 14A7.5 7.5 0 0 1 17 14"/><circle cx="12" cy="18.5" r="1"/></g>
+<text class="sa6" x="816.1" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">Wi-Fi</text>
+<path d="M862.4 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(896.4 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9L7.5 21M12 9L16.5 21M9.3 17H14.7M7.5 4.500A6.500 6.500 0 0 0 7.5 11.500M16.500 4.500A6.500 6.500 0 0 1 16.500 11.500M4.500 2A11 11 0 0 0 4.500 14M19.500 2A11 11 0 0 1 19.500 14"/><circle cx="12" cy="8" r="1.5"/></g>
+<text class="sa6" x="908.7" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">RF/SDR</text>
+<path d="M955 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(989 681) scale(1.04167)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7H8L9.500 4.500H14.500L16 7H21V19H3Z"/><circle cx="12" cy="13" r="3.5"/></g>
+<text class="sa6" x="1001.3" y="721" font-size="15.0" fill="#11142a" text-anchor="middle">Camera</text>
+<path d="M1047.6 685V721" fill="none" stroke="#b7a8ea" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(1083.6 680) scale(0.833333)" fill="none" stroke="#0a1a66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.5"/><path d="M7.500 7.500A6.500 6.500 0 0 0 7.500 16.500M16.500 7.500A6.500 6.500 0 0 1 16.500 16.500M4.500 4.500A10.500 10.500 0 0 0 4.500 19.500M19.500 4.500A10.500 10.500 0 0 1 19.500 19.500"/></g>
+<text class="sa6" x="1093.9" y="711" font-size="15.0" fill="#11142a" text-anchor="middle">Sensor I/F</text>
+<text class="ps5" x="1093.9" y="723" font-size="12.5" fill="#11142a" text-anchor="middle">ADC, SPI, I²C</text>
+<rect x="1186" y="222" width="454" height="244" rx="10" fill="#f3f6ff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M1186 258V232Q1186 222 1196 222H1630Q1640 222 1640 232V258Z" fill="#0a1a66" />
+<g transform="translate(1196 227) scale(1.08333)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="0"/><path d="M10 7V3M14 7V3M10 21V17M14 21V17M7 10H3M7 14H3M21 10H17M21 14H17"/></g>
+<text class="sa7" x="1230" y="247" font-size="20.0" fill="#ffffff" text-anchor="start">NPU architecture: programmable, efficient</text>
+<rect x="1196" y="270" width="122" height="56" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1257" y="294" font-size="16.0" fill="#11142a" text-anchor="middle">NPU controller</text>
+<text class="ps5" x="1257" y="313" font-size="14.0" fill="#11142a" text-anchor="middle">DMA, scheduler</text>
+<rect x="1196" y="334" width="122" height="56" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1257" y="358" font-size="16.0" fill="#11142a" text-anchor="middle">Instruction and</text>
+<text class="sa7" x="1257" y="377" font-size="14.0" fill="#11142a" text-anchor="middle">config. RAM</text>
+<rect x="1196" y="398" width="122" height="56" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1257" y="422" font-size="16.0" fill="#11142a" text-anchor="middle">Weight, feature</text>
+<text class="sa7" x="1257" y="441" font-size="14.0" fill="#11142a" text-anchor="middle">buffer (SRAM)</text>
+<path d="M1320 362L1330 362" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M1338 362L1330 355L1330 369Z" fill="#0a1a66" />
+<path d="M1492 362L1502 362" fill="none" stroke="#0a1a66" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" style="stroke-linecap:butt"/>
+<path d="M1510 362L1502 355L1502 369Z" fill="#0a1a66" />
+<rect x="1340" y="270" width="150" height="184" rx="6" fill="#8fb4ff"/>
+<text class="sa7" x="1415" y="289" font-size="16.0" fill="#0a1a66" text-anchor="middle">Systolic MAC array</text>
+<path d="M1344 319H1486" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1369 336V353" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1351" y="302" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1369" y="325" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1415 336V353" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1397" y="302" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1415" y="325" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1461 336V353" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1443" y="302" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1461" y="325" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1344 370H1486" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1369 387V404" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<rect x="1351" y="353" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1369" y="376" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1415 387V404" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<rect x="1397" y="353" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1415" y="376" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1461 387V404" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<rect x="1443" y="353" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1461" y="376" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<path d="M1344 421H1486" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1351" y="404" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1369" y="427" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<rect x="1397" y="404" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1415" y="427" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<rect x="1443" y="404" width="36" height="34" rx="4" fill="#ffffff" stroke="#0a1a66" stroke-width="1.5"/>
+<text class="sa7" x="1461" y="427" font-size="16.0" fill="#0a1a66" text-anchor="middle">PE</text>
+<rect x="1512" y="270" width="118" height="43" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1571" y="288" font-size="16.0" fill="#11142a" text-anchor="middle">Activation</text>
+<text class="ps5" x="1571" y="305" font-size="13.5" fill="#11142a" text-anchor="middle">ReLU/GELU</text>
+<rect x="1512" y="317" width="118" height="43" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1571" y="335" font-size="16.0" fill="#11142a" text-anchor="middle">Pooling</text>
+<text class="ps5" x="1571" y="352" font-size="13.5" fill="#11142a" text-anchor="middle">max/avg</text>
+<rect x="1512" y="364" width="118" height="43" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1571" y="382" font-size="16.0" fill="#11142a" text-anchor="middle">Quantization</text>
+<text class="ps5" x="1571" y="399" font-size="13.5" fill="#11142a" text-anchor="middle">INT8/INT16/FP16</text>
+<rect x="1512" y="411" width="118" height="43" rx="6" fill="#dfe8ff" stroke="#8fb4ff" stroke-width="1.5"/>
+<text class="sa7" x="1571" y="429" font-size="16.0" fill="#11142a" text-anchor="middle">Post-processing</text>
+<text class="ps5" x="1571" y="446" font-size="13.5" fill="#11142a" text-anchor="middle">NMS, softmax</text>
+<rect x="1186" y="480" width="454" height="270" rx="10" fill="#f3f6ff" stroke="#8fb4ff" stroke-width="2"/>
+<path d="M1186 516V490Q1186 480 1196 480H1630Q1640 480 1640 490V516Z" fill="#0a1a66" />
+<g transform="translate(1196 485) scale(1.08333)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><circle cx="12" cy="13" r="2"/><path d="M12 7.500V11M10.300 14.200L7 16.500M13.700 14.200L17 16.500"/></g>
+<text class="sa7" x="1230" y="505" font-size="20.0" fill="#ffffff" text-anchor="start">Hardware and software framework</text>
+<text class="sa7" x="1222" y="584" font-size="20.0" fill="#46309c" text-anchor="middle">SW</text>
+<text class="ps5" x="1222" y="601" font-size="13.5" fill="#46309c" text-anchor="middle">software</text>
+<path d="M1268 528Q1260 528 1260 536V578.0L1255 584.0L1260 590.0V632Q1260 640 1268 640" fill="none" stroke="#46309c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text class="sa7" x="1222" y="696" font-size="20.0" fill="#1b3bd0" text-anchor="middle">HW</text>
+<text class="ps5" x="1222" y="713" font-size="13.5" fill="#1b3bd0" text-anchor="middle">hardware</text>
+<path d="M1268 654Q1260 654 1260 662V690.0L1255 696.0L1260 702.0V730Q1260 738 1268 738" fill="none" stroke="#1b3bd0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1276" y="526" width="354" height="36" rx="5" fill="#e4dcfb"/>
+<text class="sa6" x="1286" y="549" font-size="15.0" fill="#11142a" text-anchor="start">Applications: AI, health, smart grid, UAV</text>
+<g transform="translate(1546 532) scale(1)" fill="none" stroke="#46309c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7A4.5 4.5 0 0 1 21 8.5C21 12 19 15 12 20ZM6.5 11.5H9.5L11 9L13 14L14.5 11.5H17.5"/></g>
+<g transform="translate(1574 532) scale(1)" fill="none" stroke="#46309c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L7 22M12 2L17 22M4 7H20M4 7V9.5M20 7V9.5M10 11H14M8.5 16H15.5L7 22M8.5 16L17 22"/></g>
+<g transform="translate(1602 532) scale(1)" fill="none" stroke="#46309c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9.5" width="6" height="5" rx="1"/><path d="M9 10L6.5 8M15 10L17.5 8M9 14L6.5 16M15 14L17.5 16"/><circle cx="5" cy="6.5" r="2.5"/><circle cx="19" cy="6.5" r="2.5"/><circle cx="5" cy="17.5" r="2.5"/><circle cx="19" cy="17.5" r="2.5"/></g>
+<rect x="1276" y="566" width="174" height="40" rx="5" fill="#e4dcfb"/>
+<text class="sa7" x="1363" y="583" font-size="15.0" fill="#11142a" text-anchor="middle">AI model and tools</text>
+<text class="ps5" x="1363" y="600" font-size="13.5" fill="#11142a" text-anchor="middle">PyTorch, ONNX</text>
+<rect x="1456" y="566" width="174" height="40" rx="5" fill="#e4dcfb"/>
+<text class="sa7" x="1543" y="583" font-size="15.0" fill="#11142a" text-anchor="middle">Compiler and runtime</text>
+<text class="ps5" x="1543" y="600" font-size="13.5" fill="#11142a" text-anchor="middle">ONNX Runtime, TVM</text>
+<rect x="1276" y="610" width="354" height="32" rx="5" fill="#e4dcfb"/>
+<text class="sa6" x="1453" y="631" font-size="15.0" fill="#11142a" text-anchor="middle">SDK and middleware: drivers, RTOS/Linux, security</text>
+<rect x="1276" y="652" width="354" height="32" rx="5" fill="#8fb4ff"/>
+<text class="sa7" x="1453" y="674" font-size="15.0" fill="#0a1a66" text-anchor="middle">SoC platform: multi-core RISC-V + NPU + accelerators</text>
+<rect x="1276" y="690" width="67.6" height="48" rx="5" fill="#dfe8ff"/>
+<text class="sa7" x="1309.8" y="710" font-size="15.0" fill="#11142a" text-anchor="middle">RISC-V</text>
+<text class="sa6" x="1309.8" y="727" font-size="14.0" fill="#11142a" text-anchor="middle">cores</text>
+<rect x="1347.6" y="690" width="67.6" height="48" rx="5" fill="#e4dcfb"/>
+<text class="sa7" x="1381.4" y="719" font-size="15.0" fill="#11142a" text-anchor="middle">NPU</text>
+<rect x="1419.2" y="690" width="67.6" height="48" rx="5" fill="#cdf0e1"/>
+<text class="sa7" x="1453" y="710" font-size="15.0" fill="#11142a" text-anchor="middle">Other</text>
+<text class="sa6" x="1453" y="727" font-size="12.0" fill="#11142a" text-anchor="middle">accelerators</text>
+<rect x="1490.8" y="690" width="67.6" height="48" rx="5" fill="#fff1b8"/>
+<text class="sa7" x="1524.6" y="710" font-size="15.0" fill="#11142a" text-anchor="middle">Memory</text>
+<text class="sa6" x="1524.6" y="727" font-size="14.0" fill="#11142a" text-anchor="middle">and NoC</text>
+<rect x="1562.4" y="690" width="67.6" height="48" rx="5" fill="#ffd9de"/>
+<text class="sa7" x="1596.2" y="710" font-size="15.0" fill="#11142a" text-anchor="middle">I/O and</text>
+<text class="sa6" x="1596.2" y="727" font-size="11.9" fill="#11142a" text-anchor="middle">connectivity</text>
+<path d="M52 768H212L254 853L212 938H52Q40 938 40 926V780Q40 768 52 768Z" fill="#ffd644" />
+<text class="sa7" x="130" y="850" font-size="27.0" fill="#0a1a66" text-anchor="middle">Roadmap KPIs</text>
+<text class="ps5" x="130" y="875" font-size="17.0" fill="#0a1a66" text-anchor="middle">per stage</text>
+<rect x="270" y="768" width="1370" height="170" rx="0" fill="#ffffff"/>
+<rect x="270" y="768" width="1370" height="32" rx="0" fill="#1129a0"/>
+<rect x="270" y="800" width="330" height="138" rx="0" fill="#fff1b8"/>
+<rect x="600" y="800" width="240" height="138" rx="0" fill="#dfe8ff"/>
+<text class="sa7" x="316" y="790" font-size="18.0" fill="#ffffff" text-anchor="start">Metric</text>
+<text class="sa7" x="616" y="790" font-size="18.0" fill="#ffffff" text-anchor="start">Foundation, 2020–2026</text>
+<text class="sa7" x="856" y="790" font-size="18.0" fill="#ffffff" text-anchor="start">Stage 1, 2027–2028</text>
+<text class="sa7" x="1146" y="790" font-size="18.0" fill="#ffffff" text-anchor="start">Stage 2, 2029–2030</text>
+<text class="sa7" x="1396" y="790" font-size="18.0" fill="#ffffff" text-anchor="start">Stage 3, 2031–2032</text>
+<g transform="translate(285 802.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.5"/><path d="M12 2.500V5.500M12 18.500V21.500M2.500 12H5.500M18.500 12H21.500M5.300 5.300L7.400 7.400M16.600 16.600L18.700 18.700M18.700 5.300L16.600 7.400M7.400 16.600L5.300 18.700"/></g>
+<text class="sa6" x="316" y="817.5" font-size="16.5" fill="#11142a" text-anchor="start">Technology readiness level (TRL)</text>
+<text class="sa6" x="616" y="817.5" font-size="16.5" fill="#11142a" text-anchor="start">TRL 3–4</text>
+<text class="sa6" x="856" y="817.5" font-size="16.5" fill="#11142a" text-anchor="start">TRL 5–6</text>
+<text class="sa6" x="1146" y="817.5" font-size="16.5" fill="#11142a" text-anchor="start">TRL 6–7</text>
+<text class="sa6" x="1396" y="817.5" font-size="16.5" fill="#11142a" text-anchor="start">TRL 7–8</text>
+<path d="M270 823H1640" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(285 825.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="0"/><path d="M10 7V3M14 7V3M10 21V17M14 21V17M7 10H3M7 14H3M21 10H17M21 14H17"/></g>
+<text class="sa6" x="316" y="840.5" font-size="16.5" fill="#11142a" text-anchor="start">Working hardware</text>
+<text class="sa6" x="616" y="840.5" font-size="16.5" fill="#11142a" text-anchor="start">RISC-V and accelerator IP</text>
+<text class="sa6" x="856" y="840.5" font-size="16.5" fill="#11142a" text-anchor="start">SoC on FPGA (multi-core + NPU)</text>
+<text class="sa6" x="1146" y="840.5" font-size="16.5" fill="#11142a" text-anchor="start">Test chip (tape-out)</text>
+<text class="sa6" x="1396" y="840.5" font-size="16.5" fill="#11142a" text-anchor="start">Full SoC, 3 pilots</text>
+<path d="M270 846H1640" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(285 848.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.500 2L5 13.500H11.500L10 22L19 10H12.500Z"/></g>
+<text class="sa6" x="316" y="863.5" font-size="16.5" fill="#11142a" text-anchor="start">Energy per AI inference</text>
+<text class="sa6" x="616" y="863.5" font-size="16.5" fill="#11142a" text-anchor="start">FPGA baseline</text>
+<text class="sa6" x="856" y="863.5" font-size="16.5" fill="#11142a" text-anchor="start">Baseline set</text>
+<text class="sa6" x="1146" y="863.5" font-size="16.5" fill="#11142a" text-anchor="start">3× below baseline</text>
+<text class="sa6" x="1396" y="863.5" font-size="16.5" fill="#11142a" text-anchor="start">5× below baseline</text>
+<path d="M270 869H1640" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(285 871.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H14L18 7V21H6ZM9 11H15M9 15H13"/></g>
+<text class="sa6" x="316" y="886.5" font-size="16.5" fill="#11142a" text-anchor="start">Q1/Q2 journal papers</text>
+<text class="sa6" x="616" y="886.5" font-size="16.5" fill="#11142a" text-anchor="start">8</text>
+<text class="sa6" x="856" y="886.5" font-size="16.5" fill="#11142a" text-anchor="start">4</text>
+<text class="sa6" x="1146" y="886.5" font-size="16.5" fill="#11142a" text-anchor="start">4</text>
+<text class="sa6" x="1396" y="886.5" font-size="16.5" fill="#11142a" text-anchor="start">4</text>
+<path d="M270 892H1640" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(285 894.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 22L12 19L17 22L15.500 14M9.500 9L11.300 10.800L14.700 7.300"/></g>
+<text class="sa6" x="316" y="909.5" font-size="16.5" fill="#11142a" text-anchor="start">Patents and licences</text>
+<text class="sa6" x="616" y="909.5" font-size="16.5" fill="#11142a" text-anchor="start">2 filed</text>
+<text class="sa6" x="856" y="909.5" font-size="16.5" fill="#11142a" text-anchor="start">2 filed</text>
+<text class="sa6" x="1146" y="909.5" font-size="16.5" fill="#11142a" text-anchor="start">2 filed</text>
+<text class="sa6" x="1396" y="909.5" font-size="16.5" fill="#11142a" text-anchor="start">2 filed, 1 licensed</text>
+<path d="M270 915H1640" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(285 917.5) scale(0.75)" fill="none" stroke="#0a1a66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9L12 4L22 9L12 14ZM6 11.500V16.500C9 19.500 15 19.500 18 16.500V11.500M22 9V15"/></g>
+<text class="sa6" x="316" y="932.5" font-size="16.5" fill="#11142a" text-anchor="start">Master’s and PhD graduates</text>
+<text class="sa6" x="616" y="932.5" font-size="16.5" fill="#11142a" text-anchor="start">6</text>
+<text class="sa6" x="856" y="932.5" font-size="16.5" fill="#11142a" text-anchor="start">4</text>
+<text class="sa6" x="1146" y="932.5" font-size="16.5" fill="#11142a" text-anchor="start">5</text>
+<text class="sa6" x="1396" y="932.5" font-size="16.5" fill="#11142a" text-anchor="start">6</text>
+<path d="M600 768V938" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M840 768V938" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1130 768V938" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1380 768V938" fill="none" stroke="#b9ccff" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="270" y="768" width="1370" height="170" rx="0" fill="none" stroke="#1129a0" stroke-width="2"/>
+<rect x="0" y="956" width="1680" height="74" rx="0" fill="#0a1a66"/>
+<text class="sa7" x="40" y="1002" font-size="27.0" fill="#ffd644" text-anchor="start">Expected impact</text>
+<path d="M240 972V1014" fill="none" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(262 972) scale(1.75)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="0"/><path d="M10 7V3M14 7V3M10 21V17M14 21V17M7 10H3M7 14H3M21 10H17M21 14H17"/></g>
+<text class="sa6" x="318" y="990" font-size="19.0" fill="#ffffff" text-anchor="start">Indigenous RISC-V SoC</text>
+<text class="sa6" x="318" y="1012" font-size="19.0" fill="#ffffff" text-anchor="start">and NPU technology</text>
+<path d="M568 972V1014" fill="none" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(590 972) scale(1.75)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C3 9 10 4 20 4C21 14 15 20 7 17M4 21C6 15 10 11 15 9"/></g>
+<text class="sa6" x="646" y="990" font-size="19.0" fill="#ffffff" text-anchor="start">Energy-efficient</text>
+<text class="sa6" x="646" y="1012" font-size="19.0" fill="#ffffff" text-anchor="start">and secure systems</text>
+<path d="M858 972V1014" fill="none" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(880 972) scale(1.75)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><circle cx="12" cy="13" r="2"/><path d="M12 7.500V11M10.300 14.200L7 16.500M13.700 14.200L17 16.500"/></g>
+<text class="sa6" x="936" y="990" font-size="19.0" fill="#ffffff" text-anchor="start">Multi-domain applications:</text>
+<text class="sa6" x="936" y="1012" font-size="19.0" fill="#ffffff" text-anchor="start">health, grid, IoT, UAV, transport</text>
+<path d="M1268 972V1014" fill="none" stroke="#8fb4ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(1290 972) scale(1.75)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5.500 21C5.500 11.500 18.500 11.500 18.500 21Z"/><circle cx="4.5" cy="10" r="2"/><circle cx="19.5" cy="10" r="2"/><path d="M1.500 18C1.500 14 4 13.500 5.500 14.200M22.500 18C22.500 14 20 13.500 18.500 14.200"/></g>
+<text class="sa6" x="1346" y="990" font-size="19.0" fill="#ffffff" text-anchor="start">Technology transfer</text>
+<text class="sa6" x="1346" y="1012" font-size="19.0" fill="#ffffff" text-anchor="start">and industry adoption</text>
+</svg>
