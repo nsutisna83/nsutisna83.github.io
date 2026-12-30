@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;1,400&family=Saira+Semi+Condensed:wght@500;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1020);--ink:light-dark(#11142a,#eceefa);--soft:light-dark(#50556f,#a9afcb);--line:light-dark(#d5d8e6,#2c3252);--link:light-dark(#1838c4,#9db0ff);--red:light-dark(#d01c36,#ff7486);--blue:#1b3bd0;--yellow:#ffd644}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#11142a;--soft:#50556f;--line:#d5d8e6;--link:#1838c4;--red:#c81a35;--blue:#1b3bd0;--yellow:#ffd644;--sky:#dce8ff;--lilac:#efeafe;--mint:#dff5ea;--lemon:#fff3c2}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
@@ -19,17 +18,18 @@ a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .band{padding:clamp(44px,6vw,84px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
 .soft{color:var(--soft);font-size:15px}
-.blue{background:var(--blue);color:#fff}.blue a{color:#fff}.blue :focus-visible,.blue:focus-visible{outline-color:var(--yellow)}
+.sky{background:var(--sky)}.lilac{background:var(--lilac)}.mint{background:var(--mint)}
+nav a,footer .mail{color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:18px;font-weight:500;margin-bottom:clamp(20px,4vw,48px)}
 nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
 #top{padding-top:14px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(24px,4vw,64px);align-items:center}
 .hero p{max-width:34em;margin-top:20px}.hero .role{font-size:20px;line-height:1.4;font-weight:600}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.acts a{display:flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid #fff;text-decoration:none;font-weight:600}
-.acts a:first-child{background:var(--yellow);border-color:var(--yellow);color:#11142a}.acts a:hover{text-decoration:underline}
+.acts a{display:flex;align-items:center;min-height:46px;padding:0 18px;border:2px solid var(--blue);color:var(--blue);text-decoration:none;font-weight:600}
+.acts a:first-child{background:var(--blue);color:#fff}.acts a:hover{text-decoration:underline}
 #die{width:100%;display:block}#die text{font:600 26px "Saira Semi Condensed","Arial Narrow",sans-serif}
-#die a:hover>rect:first-child,#die a:focus-visible>rect:first-child{stroke:#fff;stroke-width:6}
+#die a:hover>rect:first-child,#die a:focus-visible>rect:first-child{stroke:#11142a;stroke-width:6}
 .about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
 .about p+p{margin-top:16px}.about p{max-width:66ch}
 .rows li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}
@@ -39,15 +39,15 @@ nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a
 .yg li{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:2px 24px}.yg li+li{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
 .yg i{display:block;color:var(--soft);font-size:14px;margin-top:3px}
 .pi{color:var(--red);font-weight:600}
-.gantt li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 36px;padding:16px 0;border-top:1px solid #ffffff50;align-items:center}
-.gantt p{font-size:15px}.track{position:relative;height:26px;background:repeating-linear-gradient(90deg,#ffffff45 0 1px,#0000 1px 20%)}
-.track b{position:absolute;inset-block:3px;min-width:6px;background:var(--yellow)}
+.gantt li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:8px 36px;padding:16px 0;border-top:1px solid #11142a2e;align-items:center}
+.gantt p{font-size:15px}.track{position:relative;height:26px;background:repeating-linear-gradient(90deg,#11142a40 0 1px,#0000 1px 20%)}
+.track b{position:absolute;inset-block:3px;min-width:6px;background:var(--blue)}
 .axis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;font-size:14px}.axis div{display:grid;grid-template-columns:repeat(5,1fr)}
 .fil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .fil button{font:600 15px "Public Sans",sans-serif;min-height:44px;padding:0 14px;background:none;color:var(--ink);border:2px solid var(--line);cursor:pointer}
 .fil button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 #pubs li p{max-width:80ch}#pubs strong{font-weight:600}
-.yel{background:var(--yellow);color:#11142a}
+.yel{background:var(--lemon)}
 .lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
 .lv h3{font-size:22px;font-weight:700;border-bottom:3px solid #11142a;padding-bottom:8px}
 .lv li{padding:12px 0;border-bottom:1px solid #11142a45;line-height:1.35}.code{display:block;font-weight:600;font-size:16px}
@@ -59,7 +59,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{d
 .dom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;margin-top:22px}.dom li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px}.dom h4{font:600 19px/1.25 "Saira Semi Condensed","Arial Narrow",sans-serif;margin:0 0 2px}.dom p{font-size:15px;line-height:1.45}
 #roadmap h2{font-size:clamp(32px,3.2vw,40px)}#roadmap h3{font-size:28px;margin-top:48px}
 @media(max-width:860px){.dom{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.dom{grid-template-columns:minmax(0,1fr)}}
-.stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--yellow);color:#11142a;margin-top:20px}
+.stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#fff;margin-top:20px}
 .stg>li{display:flex;flex-direction:column;padding:26px 24px 20px}.stg>li>ul{flex:1}.stg>li+li{border-left:2px solid #11142a30}
 .stg h4{font:700 24px/1.2 "Saira Semi Condensed","Arial Narrow",sans-serif;margin:0}.stg h4 span{display:block;font:15px/1.45 "Public Sans",system-ui,sans-serif;margin-top:4px}
 .stg h5{font:600 16px/1.3 "Public Sans",system-ui,sans-serif;margin:20px 0 6px}
@@ -73,7 +73,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{d
 @media(max-width:420px){.lv{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
-<header class="band blue" id="top"><div class="in">
+<header class="band sky" id="top"><div class="in">
 <nav aria-label="Main"><a href="#about">About</a><a href="#roadmap">Roadmap</a><a href="#projects">Projects</a><a href="#chips">Chip design</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
 <div class="hero"><div><h1>Nana Sutisna</h1>
 <p class="role">Lecturer and researcher in chip design, School of Electrical Engineering and Informatics, Institut Teknologi Bandung</p>
@@ -86,20 +86,20 @@ footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{d
 <p>Dr. Nana Sutisna has more than 20 years of experience in IC design, digital systems, computer architecture and hardware accelerator development. His research covers AI/ML hardware, edge AI, FPGA and SoC, VLSI, IoT systems and semiconductor technology.</p>
 <p>His work focuses on energy-efficient, application-specific computing architectures: AI accelerators, RISC-V-based SoCs, FPGA-based edge computing and hardware–software co-design. Applications include autonomous systems, intelligent sensing, wireless communication and smart grids. He has taken part in national and international research collaborations in semiconductor design, smart grid and advanced computing systems.</p></div>
 <div><h3>Research interests</h3><ul class="rows" style="margin-top:12px" id="ints"></ul></div></div></section>
-<section class="band blue" id="roadmap"><div class="in"><h2>Research roadmap 2027–2032: multi-core <span style="white-space:nowrap">RISC-V</span> SoC platform</h2>
+<section class="band lilac" id="roadmap"><div class="in"><h2>Research roadmap 2027–2032: multi-core <span style="white-space:nowrap">RISC-V</span> SoC platform</h2>
 <p>The next stage of the research brings six domains together on one chip: a scalable, secure multi-core RISC-V system on chip with a programmable neural processing unit (NPU) and accelerators for each domain. It moves from FPGA validation to silicon, then to deployment. The plans depend on funding, chip fabrication access and partners.</p>
 <figure class="fig"><a href="roadmap.svg"><img src="roadmap.svg" width="1680" height="1030" alt="Illustration of the research roadmap 2027–2032. Six research domains feed a multi-core RISC-V SoC platform with an NPU, wireless, bio-signal, security and vision accelerators, shared memory and I/O. Side panels show the NPU architecture and the hardware and software framework. A timeline runs from the 2020–2026 foundation through FPGA, silicon and deployment stages, with KPIs for each."></a><figcaption><a href="roadmap.svg">Open the full-size roadmap</a></figcaption></figure>
 <h3>Six domains on one platform</h3><ul class="dom" id="dom"></ul>
 <h3>Actions and target KPIs for each stage</h3><p style="margin-top:8px">The figures are targets for each stage, not cumulative totals. TRL is technology readiness level, from 1 to 9. Energy is measured against the FPGA baseline.</p>
 <ul class="stg" id="stg"></ul></div></section>
 <section class="band" id="projects"><div class="in"><h2>Research projects</h2><div id="proj"></div></div></section>
-<section class="band blue" id="chips"><div class="in"><h2>Chip design in industry</h2><div class="axis"><span></span><div aria-hidden="true"><span>2006</span><span>2009</span><span>2012</span><span>2015</span><span>2018</span></div></div><ul class="gantt" id="gantt"></ul></div></section>
+<section class="band mint" id="chips"><div class="in"><h2>Chip design in industry</h2><div class="axis"><span></span><div aria-hidden="true"><span>2006</span><span>2009</span><span>2012</span><span>2015</span><span>2018</span></div></div><ul class="gantt" id="gantt"></ul></div></section>
 <section class="band" id="publications"><div class="in"><h2>Selected publications</h2><div class="fil" id="fil" role="group" aria-label="Filter by topic"></div><ul class="rows" id="pubs" aria-live="polite"></ul>
 <p class="soft" style="margin-top:20px">* Corresponding author. The full list is on <a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a>.</p></div></section>
 <section class="band yel" id="teaching"><div class="in"><h2>Courses taught at ITB</h2><div class="lv" id="crs"></div></div></section>
 <section class="band" id="career"><div class="in two"><div><h2>Positions</h2><ul class="rows" id="pos"></ul></div><div><h2>Education</h2><ul class="rows" id="edu"></ul></div><div><h2>Consultancy</h2><ul class="rows" id="con"></ul></div><div><h2>Honors and awards</h2><ul class="rows" id="awd"></ul></div></div></section>
 </main>
-<footer class="band blue" id="contact"><div class="in"><h2>Contact</h2><a class="mail" href="mailto:nsutisna@itb.ac.id">nsutisna@itb.ac.id</a>
+<footer class="band sky" id="contact"><div class="in"><h2>Contact</h2><a class="mail" href="mailto:nsutisna@itb.ac.id">nsutisna@itb.ac.id</a>
 <p style="margin-top:16px">School of Electrical Engineering and Informatics, Institut Teknologi Bandung, Indonesia</p>
 <ul><li><a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a></li><li><a href="https://orcid.org/0000-0002-8435-9242">ORCID</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=56038758900">Scopus</a></li><li><a href="#top">Back to top</a></li></ul></div></footer>
 <script>{
@@ -211,7 +211,7 @@ const R=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fi
  L=(d,s,w=3)=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}"/>`,
  T=(x,y,t,f)=>`<text x="${x}" y="${y}" fill="${f}">${t}</text>`,
  B=(k,l,s)=>`<a href="#${k==='pr'?'projects':'publications'}" data-t="${k}" aria-label="${l}">${s}</a>`;
-let s=N(13,i=>{const p=66+i*36,q=p+9,o=300+(q-300)*1.12;return L(`M${q} 22L${o} -20M${q} 578L${o} 620M22 ${q}L-20 ${o}M578 ${q}L620 ${o}`,'#ffd644',2.5)});
+let s=N(13,i=>{const p=66+i*36,q=p+9,o=300+(q-300)*1.12;return L(`M${q} 22L${o} -20M${q} 578L${o} 620M22 ${q}L-20 ${o}M578 ${q}L620 ${o}`,'#d9a400',2.5)});
 s+=R(12,18,588,588,'#0a1a66')+R(6,6,588,588,'#1129a0')+R(6,6,588,5,'#6f88ff')+R(6,6,5,588,'#6f88ff');
 s+=N(13,i=>{const p=66+i*36;return [[p,16],[p,566],[16,p],[566,p]].map(([x,y])=>R(x,y,18,18,'#ffd644')+R(x+5,y+5,8,8,'#b98d00')).join('')});
 s+=R(46,46,508,508,'none','stroke="#5a74f5" stroke-width="3"');
