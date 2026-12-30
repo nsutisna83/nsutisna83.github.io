@@ -55,13 +55,26 @@ nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a
 .two .rows li{grid-template-columns:104px minmax(0,1fr);gap:4px 20px}
 footer .mail{font:700 clamp(28px,5vw,48px)/1.15 "Saira Semi Condensed",sans-serif;overflow-wrap:anywhere}
 footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{display:flex;align-items:center;min-height:44px}
+.road{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:32px}
+.road th{text-align:left;vertical-align:top;font-family:"Saira Semi Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.25}
+.road thead th{padding:0 20px 24px 0;font-size:24px;font-weight:700}.road thead th:first-child{width:17%}
+.road thead span{display:block;font:15px/1.45 "Public Sans",system-ui,sans-serif;margin-top:6px}
+.road tbody th{font-size:19px;padding:0 20px 30px 0}
+.road td{position:relative;vertical-align:top;padding:22px 20px 30px 0;font-size:15px;line-height:1.45}
+.road td::before{content:"";position:absolute;left:0;right:0;top:7px;border-top:3px dashed #ffffff90}
+.road td::after{content:"";box-sizing:border-box;position:absolute;left:0;top:0;width:17px;height:17px;border-radius:50%;background:var(--blue);border:4px solid var(--yellow)}
+.road td.did::before{border-top:3px solid var(--yellow)}.road td.did::after{background:var(--yellow)}
+@media(max-width:860px){.road,.road tbody,.road tr,.road tbody th,.road td{display:block}.road thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.road tr{padding-bottom:26px}.road tbody th{font-size:22px;padding:0 0 12px}
+.road td{padding:0 0 18px 34px}.road td::before,.road td.did::before{left:7px;right:auto;top:6px;bottom:-6px;border-top:0;border-left:3px dashed #ffffff90}.road td.did::before{border-left:3px solid var(--yellow)}.road td:last-child{padding-bottom:0}.road td:last-child::before{display:none}.road td::after{top:3px}
+.road td b{display:block}}
+@media(min-width:861px){.road td b{display:none}}
 @media(max-width:860px){.lv{grid-template-columns:repeat(2,minmax(0,1fr))}.about,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}.yg,.yg li,.rows li,.two .rows li,.gantt li,.axis{grid-template-columns:minmax(0,1fr)}.yg>.yr{margin-bottom:14px}.axis>span{display:none}nav{gap:0 18px}}
 @media(max-width:420px){.lv{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="band blue" id="top"><div class="in">
-<nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#chips">Chip design</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#about">About</a><a href="#roadmap">Roadmap</a><a href="#projects">Projects</a><a href="#chips">Chip design</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
 <div class="hero"><div><h1>Nana Sutisna</h1>
 <p class="role">Lecturer and researcher in chip design, School of Electrical Engineering and Informatics, Institut Teknologi Bandung</p>
 <p>Energy-efficient processors built for specific jobs: AI accelerators, RISC-V systems on chip and wireless baseband.</p>
@@ -73,7 +86,10 @@ footer ul{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:22px}footer li a{d
 <p>Dr. Nana Sutisna has more than 20 years of experience in IC design, digital systems, computer architecture and hardware accelerator development. His research covers AI/ML hardware, edge AI, FPGA and SoC, VLSI, IoT systems and semiconductor technology.</p>
 <p>His work focuses on energy-efficient, application-specific computing architectures: AI accelerators, RISC-V-based SoCs, FPGA-based edge computing and hardware–software co-design. Applications include autonomous systems, intelligent sensing, wireless communication and smart grids. He has taken part in national and international research collaborations in semiconductor design, smart grid and advanced computing systems.</p></div>
 <div><h3>Research interests</h3><ul class="rows" style="margin-top:12px" id="ints"></ul></div></div></section>
-<section class="band" id="projects" style="padding-top:0"><div class="in"><h2>Research projects</h2><div id="proj"></div></div></section>
+<section class="band blue" id="roadmap"><div class="in"><h2>Research roadmap to 2032</h2>
+<p style="max-width:66ch">Six research topics, each proven on FPGA first, then brought together in one shared system on chip and taken into real use. Solid lines are past and current work. Dashed lines are plans, which depend on funding, chip fabrication access and partners.</p>
+<table class="road"><thead><tr><th scope="col">Topic</th><th scope="col">2006–2026<span>Work so far</span></th><th scope="col">2027–2028<span>Prove on FPGA</span></th><th scope="col">2029–2030<span>Integrate in silicon</span></th><th scope="col">2031–2032<span>Deploy and transfer</span></th></tr></thead><tbody id="road"></tbody></table></div></section>
+<section class="band" id="projects"><div class="in"><h2>Research projects</h2><div id="proj"></div></div></section>
 <section class="band blue" id="chips"><div class="in"><h2>Chip design in industry</h2><div class="axis"><span></span><div aria-hidden="true"><span>2006</span><span>2009</span><span>2012</span><span>2015</span><span>2018</span></div></div><ul class="gantt" id="gantt"></ul></div></section>
 <section class="band" id="publications"><div class="in"><h2>Selected publications</h2><div class="fil" id="fil" role="group" aria-label="Filter by topic"></div><ul class="rows" id="pubs" aria-live="polite"></ul>
 <p class="soft" style="margin-top:20px">* Corresponding author. The full list is on <a href="https://scholar.google.co.id/citations?user=mH4irkIAAAAJ&amp;hl=id">Google Scholar</a>.</p></div></section>
@@ -88,6 +104,17 @@ const $=i=>document.getElementById(i),put=(i,a,f)=>$(i).innerHTML=a.map(f).join(
 const row=([y,t,s])=>`<li><span class="yr">${y}</span><div><h3>${t}</h3>${s?`<p class="soft">${s}</p>`:''}</div></li>`;
 
 put('ints',['VLSI design','Energy-efficient edge AI accelerators','Multi-core RISC-V systems on chip','Edge computing and intelligent systems','Wireless communication system design'],t=>`<li style="display:block;padding:11px 0">${t}</li>`);
+
+// Roadmap: [topic, work so far, 2027–2028, 2029–2030, 2031–2032]
+const stages=['2006–2026, work so far','2027–2028, prove on FPGA','2029–2030, integrate in silicon','2031–2032, deploy and transfer'];
+put('road',[
+['AI accelerators','YOLO, CNN, DQN, Q-learning and keyword-spotting cores','Build one core for sparse inference and on-chip learning','Tape out the core; add transformer and spiking models','License the core as IP to chip and device makers'],
+['RISC-V SoC and memory','Multi-core RISC-V, edge AI SoC, energy-efficient memory','Release a multi-core RISC-V and AI platform on FPGA','Tape out the SoC with low-energy memory for AI data','Release the SoC as the shared platform for all topics'],
+['Wireless baseband','WiMAX, WLAN, Li-Fi, underwater optical and SDR modems','Add AI channel estimation to the OFDM processor','Merge radio and optical links in one baseband design','Validate the links in IoT and vehicle field tests'],
+['Health and bio chips','Wearable SoC, ECG, brain–machine interface, DNA analysis','Validate the wearable SoC on recorded ECG data','Run ECG, neural and DNA analysis on the shared SoC','Pilot the wearable with a hospital partner'],
+['Secure hardware','Homomorphic encryption accelerators, Java Card','Speed up encrypted AI; finish the Java Card prototype','Add encryption and key storage blocks to the SoC','Take the secure SoC through security certification'],
+['Autonomous and smart systems','Robots, UAVs, vehicle platoons, Bandung traffic, substations, smart metering','Run UAV vision and substation diagnostics on FPGA','Trial at one road junction and one substation','Pilot traffic control and grid monitoring with partners']
+],([t,...c])=>`<tr><th scope="row">${t}</th>${c.map((x,i)=>`<td${i?'':' class="did"'}><b>${stages[i]}</b>${x}</td>`).join('')}</tr>`);
 
 // Projects: [English title, programme, role, original Indonesian title if any]
 const PI='Principal investigator';
